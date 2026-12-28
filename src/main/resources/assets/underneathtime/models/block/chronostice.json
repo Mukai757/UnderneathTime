@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "underneathtime:block/chronostice",
+    "m0": "underneathtime:block/chronostice"
+  },
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "elements": [
+    {"from":[2.4,0,7.995],"to":[13.6,9,8.005],"rotation":{"origin":[8,8,8],"axis":"y","angle":45,"rescale":false},"shade":false,"faces":{"north":{"texture":"#m0","uv":[0,0,16,16]},"south":{"texture":"#m0","uv":[16,0,0,16]}}},
+    {"from":[2.4,0,7.995],"to":[13.6,9,8.005],"rotation":{"origin":[8,8,8],"axis":"y","angle":-45,"rescale":false},"shade":false,"faces":{"north":{"texture":"#m0","uv":[0,0,16,16]},"south":{"texture":"#m0","uv":[16,0,0,16]}}}
+  ]
+}

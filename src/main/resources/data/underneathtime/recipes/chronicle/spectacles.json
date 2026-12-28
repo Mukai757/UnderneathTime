@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "POP"
+  ],
+  "key": {
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "P": {
+      "item": "underneathtime:rift_glass"
+    },
+    "O": {
+      "item": "underneathtime:star_core"
+    }
+  },
+  "result": {
+    "item": "underneathtime:spectacles",
+    "count": 1
+  }
+}

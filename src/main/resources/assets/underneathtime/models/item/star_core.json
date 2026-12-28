@@ -1,0 +1,4177 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "underneathtime:item/constellation/star_core"
+  },
+  "base": {
+    "textures": {
+      "enamel": "underneathtime:item/enamel/palette",
+      "particle": "#enamel"
+    },
+    "display": {
+      "fixed": {
+        "rotation": [
+          0,
+          180,
+          0
+        ],
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.85,
+          0.85,
+          0.85
+        ]
+      },
+      "ground": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          2,
+          0
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "thirdperson_righthand": {
+        "rotation": [
+          12,
+          -12,
+          0
+        ],
+        "translation": [
+          0,
+          2.4,
+          1.2
+        ],
+        "scale": [
+          0.58,
+          0.58,
+          0.58
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          3,
+          -28,
+          1
+        ],
+        "translation": [
+          -0.51,
+          3.62,
+          0.9
+        ],
+        "scale": [
+          0.55,
+          0.55,
+          0.55
+        ]
+      },
+      "thirdperson_lefthand": {
+        "rotation": [
+          12,
+          12,
+          0
+        ],
+        "translation": [
+          0,
+          2.4,
+          1.2
+        ],
+        "scale": [
+          0.58,
+          0.58,
+          0.58
+        ]
+      },
+      "firstperson_lefthand": {
+        "rotation": [
+          3,
+          28,
+          -1
+        ],
+        "translation": [
+          -0.51,
+          3.62,
+          0.9
+        ],
+        "scale": [
+          0.55,
+          0.55,
+          0.55
+        ]
+      }
+    },
+    "elements": [
+      {
+        "from": [
+          14.225,
+          7.475,
+          7.475
+        ],
+        "to": [
+          15.275,
+          8.525,
+          8.525
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            14.75,
+            8.0,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          13.483,
+          7.821,
+          7.727
+        ],
+        "to": [
+          14.04,
+          12.951,
+          8.273
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            13.761,
+            10.386,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 22.5
+        }
+      },
+      {
+        "from": [
+          12.169,
+          12.169,
+          7.396
+        ],
+        "to": [
+          13.377,
+          13.377,
+          8.604
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            12.773,
+            12.773,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          7.821,
+          13.483,
+          7.727
+        ],
+        "to": [
+          12.951,
+          14.04,
+          8.273
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            10.386,
+            13.761,
+            8.0
+          ],
+          "axis": "z",
+          "angle": -22.5
+        }
+      },
+      {
+        "from": [
+          7.475,
+          14.225,
+          7.475
+        ],
+        "to": [
+          8.525,
+          15.275,
+          8.525
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            8.0,
+            14.75,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          3.049,
+          13.483,
+          7.727
+        ],
+        "to": [
+          8.179,
+          14.04,
+          8.273
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            5.614,
+            13.761,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 22.5
+        }
+      },
+      {
+        "from": [
+          2.623,
+          12.169,
+          7.396
+        ],
+        "to": [
+          3.831,
+          13.377,
+          8.604
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            3.227,
+            12.773,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          1.96,
+          7.821,
+          7.727
+        ],
+        "to": [
+          2.517,
+          12.951,
+          8.273
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            2.239,
+            10.386,
+            8.0
+          ],
+          "axis": "z",
+          "angle": -22.5
+        }
+      },
+      {
+        "from": [
+          0.725,
+          7.475,
+          7.475
+        ],
+        "to": [
+          1.775,
+          8.525,
+          8.525
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            1.25,
+            8.0,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          1.96,
+          3.049,
+          7.727
+        ],
+        "to": [
+          2.517,
+          8.179,
+          8.273
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            2.239,
+            5.614,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 22.5
+        }
+      },
+      {
+        "from": [
+          2.623,
+          2.623,
+          7.396
+        ],
+        "to": [
+          3.831,
+          3.831,
+          8.604
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            3.227,
+            3.227,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          3.049,
+          1.96,
+          7.727
+        ],
+        "to": [
+          8.179,
+          2.517,
+          8.273
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            5.614,
+            2.239,
+            8.0
+          ],
+          "axis": "z",
+          "angle": -22.5
+        }
+      },
+      {
+        "from": [
+          7.475,
+          0.725,
+          7.475
+        ],
+        "to": [
+          8.525,
+          1.775,
+          8.525
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            8.0,
+            1.25,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          7.821,
+          1.96,
+          7.727
+        ],
+        "to": [
+          12.951,
+          2.517,
+          8.273
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            10.386,
+            2.239,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 22.5
+        }
+      },
+      {
+        "from": [
+          12.169,
+          2.623,
+          7.396
+        ],
+        "to": [
+          13.377,
+          3.831,
+          8.604
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            12.773,
+            3.227,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          13.483,
+          3.049,
+          7.727
+        ],
+        "to": [
+          14.04,
+          8.179,
+          8.273
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            13.761,
+            5.614,
+            8.0
+          ],
+          "axis": "z",
+          "angle": -22.5
+        }
+      },
+      {
+        "from": [
+          13.465,
+          7.545,
+          7.545
+        ],
+        "to": [
+          14.375,
+          8.455,
+          8.455
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            13.92,
+            8.0,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          12.812,
+          7.782,
+          7.843
+        ],
+        "to": [
+          13.294,
+          8.218,
+          12.343
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            13.053,
+            8.0,
+            10.093
+          ],
+          "axis": "y",
+          "angle": -22.5
+        }
+      },
+      {
+        "from": [
+          11.663,
+          7.477,
+          11.663
+        ],
+        "to": [
+          12.709,
+          8.523,
+          12.709
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            12.186,
+            8.0,
+            12.186
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          7.843,
+          7.782,
+          12.812
+        ],
+        "to": [
+          12.343,
+          8.218,
+          13.294
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            10.093,
+            8.0,
+            13.053
+          ],
+          "axis": "y",
+          "angle": 22.5
+        }
+      },
+      {
+        "from": [
+          7.545,
+          7.545,
+          13.465
+        ],
+        "to": [
+          8.455,
+          8.455,
+          14.375
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            8.0,
+            8.0,
+            13.92
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          3.657,
+          7.782,
+          12.812
+        ],
+        "to": [
+          8.157,
+          8.218,
+          13.294
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            5.907,
+            8.0,
+            13.053
+          ],
+          "axis": "y",
+          "angle": -22.5
+        }
+      },
+      {
+        "from": [
+          3.291,
+          7.477,
+          11.663
+        ],
+        "to": [
+          4.337,
+          8.523,
+          12.709
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            3.814,
+            8.0,
+            12.186
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          2.706,
+          7.782,
+          7.843
+        ],
+        "to": [
+          3.188,
+          8.218,
+          12.343
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            2.947,
+            8.0,
+            10.093
+          ],
+          "axis": "y",
+          "angle": 22.5
+        }
+      },
+      {
+        "from": [
+          1.625,
+          7.545,
+          7.545
+        ],
+        "to": [
+          2.535,
+          8.455,
+          8.455
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            2.08,
+            8.0,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          2.706,
+          7.782,
+          3.657
+        ],
+        "to": [
+          3.188,
+          8.218,
+          8.157
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            2.947,
+            8.0,
+            5.907
+          ],
+          "axis": "y",
+          "angle": -22.5
+        }
+      },
+      {
+        "from": [
+          3.291,
+          7.477,
+          3.291
+        ],
+        "to": [
+          4.337,
+          8.523,
+          4.337
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            3.814,
+            8.0,
+            3.814
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          3.657,
+          7.782,
+          2.706
+        ],
+        "to": [
+          8.157,
+          8.218,
+          3.188
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            5.907,
+            8.0,
+            2.947
+          ],
+          "axis": "y",
+          "angle": 22.5
+        }
+      },
+      {
+        "from": [
+          7.545,
+          7.545,
+          1.625
+        ],
+        "to": [
+          8.455,
+          8.455,
+          2.535
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            8.0,
+            8.0,
+            2.08
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          7.843,
+          7.782,
+          2.706
+        ],
+        "to": [
+          12.343,
+          8.218,
+          3.188
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            10.093,
+            8.0,
+            2.947
+          ],
+          "axis": "y",
+          "angle": -22.5
+        }
+      },
+      {
+        "from": [
+          11.663,
+          7.477,
+          3.291
+        ],
+        "to": [
+          12.709,
+          8.523,
+          4.337
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 6,
+              "sky_light": 6,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            12.186,
+            8.0,
+            3.814
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          12.812,
+          7.782,
+          3.657
+        ],
+        "to": [
+          13.294,
+          8.218,
+          8.157
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              0.3,
+              7.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 5,
+              "sky_light": 5,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            13.053,
+            8.0,
+            5.907
+          ],
+          "axis": "y",
+          "angle": 22.5
+        }
+      },
+      {
+        "from": [
+          6.087,
+          6.087,
+          6.087
+        ],
+        "to": [
+          9.913,
+          9.913,
+          9.913
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              4.3,
+              2.3,
+              5.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              4.3,
+              2.3,
+              5.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          7.066,
+          4.707,
+          7.066
+        ],
+        "to": [
+          8.934,
+          11.293,
+          8.934
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              2.3,
+              7.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "axis": "y",
+          "angle": 45
+        }
+      },
+      {
+        "from": [
+          7.573,
+          3.684,
+          7.573
+        ],
+        "to": [
+          8.427,
+          12.316,
+          8.427
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              12.3,
+              2.3,
+              13.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              2.3,
+              9.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              2.3,
+              11.7,
+              3.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "from": [
+          3.435,
+          7.805,
+          7.875
+        ],
+        "to": [
+          12.565,
+          8.195,
+          8.485
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              12.3,
+              0.3,
+              13.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              0.3,
+              9.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              10.3,
+              0.3,
+              11.7,
+              1.7
+            ],
+            "forge_data": {
+              "block_light": 15,
+              "sky_light": 15,
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "from": [
+          7.75,
+          4.745,
+          7.645
+        ],
+        "to": [
+          8.25,
+          11.255,
+          8.355
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              4.3,
+              9.7,
+              5.7
+            ],
+            "forge_data": {
+              "block_light": 14,
+              "sky_light": 14,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              4.3,
+              4.3,
+              5.7,
+              5.7
+            ],
+            "forge_data": {
+              "block_light": 14,
+              "sky_light": 14,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              4.3,
+              4.3,
+              5.7,
+              5.7
+            ],
+            "forge_data": {
+              "block_light": 14,
+              "sky_light": 14,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              4.3,
+              7.7,
+              5.7
+            ],
+            "forge_data": {
+              "block_light": 14,
+              "sky_light": 14,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              4.3,
+              7.7,
+              5.7
+            ],
+            "forge_data": {
+              "block_light": 14,
+              "sky_light": 14,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              4.3,
+              7.7,
+              5.7
+            ],
+            "forge_data": {
+              "block_light": 14,
+              "sky_light": 14,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "axis": "z",
+          "angle": -45
+        }
+      },
+      {
+        "from": [
+          7.75,
+          4.745,
+          7.645
+        ],
+        "to": [
+          8.25,
+          11.255,
+          8.355
+        ],
+        "faces": {
+          "up": {
+            "texture": "#enamel",
+            "uv": [
+              8.3,
+              4.3,
+              9.7,
+              5.7
+            ],
+            "forge_data": {
+              "block_light": 14,
+              "sky_light": 14,
+              "ambient_occlusion": false
+            }
+          },
+          "down": {
+            "texture": "#enamel",
+            "uv": [
+              4.3,
+              4.3,
+              5.7,
+              5.7
+            ],
+            "forge_data": {
+              "block_light": 14,
+              "sky_light": 14,
+              "ambient_occlusion": false
+            }
+          },
+          "east": {
+            "texture": "#enamel",
+            "uv": [
+              4.3,
+              4.3,
+              5.7,
+              5.7
+            ],
+            "forge_data": {
+              "block_light": 14,
+              "sky_light": 14,
+              "ambient_occlusion": false
+            }
+          },
+          "west": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              4.3,
+              7.7,
+              5.7
+            ],
+            "forge_data": {
+              "block_light": 14,
+              "sky_light": 14,
+              "ambient_occlusion": false
+            }
+          },
+          "south": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              4.3,
+              7.7,
+              5.7
+            ],
+            "forge_data": {
+              "block_light": 14,
+              "sky_light": 14,
+              "ambient_occlusion": false
+            }
+          },
+          "north": {
+            "texture": "#enamel",
+            "uv": [
+              6.3,
+              4.3,
+              7.7,
+              5.7
+            ],
+            "forge_data": {
+              "block_light": 14,
+              "sky_light": 14,
+              "ambient_occlusion": false
+            }
+          }
+        },
+        "rotation": {
+          "origin": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "axis": "z",
+          "angle": 45
+        }
+      }
+    ],
+    "ambientocclusion": false
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "underneathtime:item/constellation/star_core"
+      }
+    }
+  }
+}

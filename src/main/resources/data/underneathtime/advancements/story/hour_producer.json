@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/work_star_loom",
+  "display": {
+    "icon": {
+      "item": "underneathtime:hour_producer"
+    },
+    "title": {
+      "text": "整点报时"
+    },
+    "description": {
+      "text": "无影列车 · 建造时级集时器。悖论熔炉会消耗大量流体，最好为它单独安排一条供应线。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/rift_key",
+  "display": {
+    "icon": {
+      "item": "underneathtime:echo_seal"
+    },
+    "title": {
+      "text": "初响"
+    },
+    "description": {
+      "text": "六小时的车票 · 在祭坛举行初响仪式。离开一世界主城 112 格以上，找一片平坦、露天且没有积水的土地。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

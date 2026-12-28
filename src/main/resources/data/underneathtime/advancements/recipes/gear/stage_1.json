@@ -1,0 +1,48 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "obtained": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:time_diamond"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtained"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "underneathtime:gear/gear_sword",
+      "underneathtime:gear/gear_pickaxe",
+      "underneathtime:gear/gear_helmet",
+      "underneathtime:gear/gear_chestplate",
+      "underneathtime:gear/gear_leggings",
+      "underneathtime:gear/gear_boots",
+      "underneathtime:gear/module_copy",
+      "underneathtime:gear/module_regrow",
+      "underneathtime:gear/module_rift",
+      "underneathtime:gear/module_combo",
+      "underneathtime:gear/module_corrosion",
+      "underneathtime:gear/module_reversal",
+      "underneathtime:gear/module_heat",
+      "underneathtime:gear/module_width",
+      "underneathtime:gear/module_byproduct",
+      "underneathtime:gear/module_preservation",
+      "underneathtime:gear/module_static_time",
+      "underneathtime:gear/module_shield",
+      "underneathtime:gear/module_haste",
+      "underneathtime:gear/module_purge",
+      "underneathtime:gear/module_magnet",
+      "underneathtime:gear/module_evade"
+    ]
+  }
+}

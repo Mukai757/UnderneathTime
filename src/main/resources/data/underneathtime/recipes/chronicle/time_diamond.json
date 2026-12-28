@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FFF",
+    "FJF",
+    "FFF"
+  ],
+  "key": {
+    "F": {
+      "item": "underneathtime:time_fragment"
+    },
+    "J": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "item": "underneathtime:time_diamond",
+    "count": 1
+  }
+}

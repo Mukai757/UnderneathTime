@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/sign",
+  "display": {
+    "icon": {
+      "item": "underneathtime:astrolabe"
+    },
+    "title": {
+      "text": "画一条地平线"
+    },
+    "description": {
+      "text": "露天观测者 · 做出星盘，拿在手里到露天右击。选曙光，把内中外环分别对到金色刻度，再记录。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

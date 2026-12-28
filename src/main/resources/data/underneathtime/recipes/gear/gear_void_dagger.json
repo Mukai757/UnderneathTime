@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " v",
+    "sc"
+  ],
+  "key": {
+    "v": {
+      "item": "underneathtime:void_pearl"
+    },
+    "s": {
+      "item": "underneathtime:gear_socket"
+    },
+    "c": {
+      "item": "underneathtime:chrono_ingot"
+    }
+  },
+  "result": {
+    "item": "underneathtime:gear_void_dagger",
+    "count": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " B ",
+    "PHP",
+    " T "
+  ],
+  "key": {
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "P": {
+      "item": "minecraft:glass"
+    },
+    "H": {
+      "type": "underneathtime:empty_vessel",
+      "item": "underneathtime:hourglass_1"
+    },
+    "T": {
+      "item": "underneathtime:time_crystal"
+    }
+  },
+  "result": {
+    "item": "underneathtime:hourglass_2",
+    "count": 1
+  }
+}

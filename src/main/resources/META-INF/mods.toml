@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="underneathtime"
+version="1.0.0"
+displayName="时空深渊 · 第十三刻"
+authors="Mukai"
+logoFile="assets/underneathtime/icon.png"
+description='''
+在三座主城的钟声里，与战忽局一起找回消失的第十三刻。
+将时间凝成流体，让空间驱动机器。每一次选择都要付出生命的秒数。
+'''
+[[dependencies.underneathtime]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.0,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.underneathtime]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

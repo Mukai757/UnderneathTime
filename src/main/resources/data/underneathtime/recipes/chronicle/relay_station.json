@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "hEh",
+    "YXY",
+    "hEh"
+  ],
+  "key": {
+    "h": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "Y": {
+      "item": "underneathtime:orbital_gear"
+    },
+    "X": {
+      "item": "underneathtime:brass_casing"
+    }
+  },
+  "result": {
+    "item": "underneathtime:relay_station",
+    "count": 2
+  }
+}

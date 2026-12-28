@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OZO",
+    "UFU",
+    "MYM"
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "Z": {
+      "item": "underneathtime:chrono_ingot"
+    },
+    "U": {
+      "item": "underneathtime:space_coil"
+    },
+    "F": {
+      "item": "minecraft:blast_furnace"
+    },
+    "M": {
+      "item": "underneathtime:space_alloy"
+    },
+    "Y": {
+      "item": "underneathtime:orbital_gear"
+    }
+  },
+  "result": {
+    "item": "underneathtime:paradox_furnace",
+    "count": 1
+  }
+}

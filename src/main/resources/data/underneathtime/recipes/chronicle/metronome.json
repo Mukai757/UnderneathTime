@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    "BXB",
+    "yKy"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "X": {
+      "item": "minecraft:note_block"
+    },
+    "y": {
+      "item": "minecraft:stone_bricks"
+    },
+    "K": {
+      "item": "minecraft:clock"
+    }
+  },
+  "result": {
+    "item": "underneathtime:metronome",
+    "count": 1
+  }
+}

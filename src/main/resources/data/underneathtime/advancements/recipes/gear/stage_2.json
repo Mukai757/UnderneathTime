@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "obtained": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:chrono_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtained"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "underneathtime:gear/gear_extension",
+      "underneathtime:gear/gear_void_dagger",
+      "underneathtime:gear/gear_rift_dagger",
+      "underneathtime:gear/module_loop",
+      "underneathtime:gear/module_inversion",
+      "underneathtime:gear/module_challenge",
+      "underneathtime:gear/module_aura",
+      "underneathtime:gear/module_transport"
+    ]
+  }
+}

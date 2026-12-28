@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "underneathtime:block/rift_glass",
+    "m0": "underneathtime:block/rift_glass"
+  },
+  "render_type": "minecraft:cutout",
+  "elements": [
+    {"from":[0,0,0],"to":[16,16,16],"faces":{"north":{"texture":"#m0","uv":[0,0,16,16],"cullface":"north","forge_data":{"block_light":3,"sky_light":3,"ambient_occlusion":false}},"east":{"texture":"#m0","uv":[0,0,16,16],"cullface":"east","forge_data":{"block_light":3,"sky_light":3,"ambient_occlusion":false}},"south":{"texture":"#m0","uv":[0,0,16,16],"cullface":"south","forge_data":{"block_light":3,"sky_light":3,"ambient_occlusion":false}},"west":{"texture":"#m0","uv":[0,0,16,16],"cullface":"west","forge_data":{"block_light":3,"sky_light":3,"ambient_occlusion":false}},"up":{"texture":"#m0","uv":[0,0,16,16],"cullface":"up","forge_data":{"block_light":3,"sky_light":3,"ambient_occlusion":false}},"down":{"texture":"#m0","uv":[0,0,16,16],"cullface":"down","forge_data":{"block_light":3,"sky_light":3,"ambient_occlusion":false}}}}
+  ]
+}

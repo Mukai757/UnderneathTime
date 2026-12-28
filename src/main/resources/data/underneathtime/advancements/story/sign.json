@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "underneathtime:liber"
+    },
+    "title": {
+      "text": "欢迎光临"
+    },
+    "description": {
+      "text": "灰烬里的人 · 你寻求力量，而我会赠予你知识。战忽局的来信只有这句话。请在时之书里登记一种身份。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:textures/block/deepslate_tiles.png"
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

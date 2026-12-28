@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MUM",
+    " c ",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "underneathtime:space_alloy"
+    },
+    "U": {
+      "item": "underneathtime:space_coil"
+    },
+    "c": {
+      "item": "minecraft:compass"
+    }
+  },
+  "result": {
+    "item": "underneathtime:anchor",
+    "count": 1
+  }
+}

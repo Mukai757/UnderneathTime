@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " g ",
+    "gVg",
+    " g "
+  ],
+  "key": {
+    "g": {
+      "item": "minecraft:popped_chorus_fruit"
+    },
+    "V": {
+      "item": "underneathtime:void_pearl"
+    }
+  },
+  "result": {
+    "item": "underneathtime:void_crystal",
+    "count": 1
+  }
+}

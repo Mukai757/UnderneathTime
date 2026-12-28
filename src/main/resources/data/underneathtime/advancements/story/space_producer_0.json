@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/first_drop",
+  "display": {
+    "icon": {
+      "item": "underneathtime:space_producer_0"
+    },
+    "title": {
+      "text": "火的另一种读法"
+    },
+    "description": {
+      "text": "黄铜与潮汐 · 在集时器旁建空间燃机 Ⅰ。燃料槽只接收可燃物。管道或相邻方块都可以传输。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

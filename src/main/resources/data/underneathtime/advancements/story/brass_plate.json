@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/time_crystal",
+  "display": {
+    "icon": {
+      "item": "underneathtime:brass_plate"
+    },
+    "title": {
+      "text": "学徒的第一块黄铜"
+    },
+    "description": {
+      "text": "灰烬里的人 · 铜锭和金粒可在工作台制成黄铜压板。以后换用空间辊压机可以节约黄金。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

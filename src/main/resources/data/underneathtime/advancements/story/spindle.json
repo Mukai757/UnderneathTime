@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/day_producer",
+  "display": {
+    "icon": {
+      "item": "underneathtime:spindle"
+    },
+    "title": {
+      "text": "两条路的交点"
+    },
+    "description": {
+      "text": "天穹的背面 · 按图录围出时轴耦合器，在机器中点检查可看到缺块。先建底板和四根角柱，控制器在中心。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

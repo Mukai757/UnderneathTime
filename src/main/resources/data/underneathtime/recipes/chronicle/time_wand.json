@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  D",
+    " v ",
+    "B  "
+  ],
+  "key": {
+    "D": {
+      "item": "underneathtime:time_diamond"
+    },
+    "v": {
+      "item": "minecraft:blaze_rod"
+    },
+    "B": {
+      "item": "underneathtime:brass_plate"
+    }
+  },
+  "result": {
+    "item": "underneathtime:time_wand",
+    "count": 1
+  }
+}

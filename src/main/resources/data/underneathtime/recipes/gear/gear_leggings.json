@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "asa",
+    "t t",
+    "a a"
+  ],
+  "key": {
+    "t": {
+      "item": "underneathtime:time_diamond"
+    },
+    "a": {
+      "item": "underneathtime:space_alloy"
+    },
+    "s": {
+      "item": "underneathtime:gear_socket"
+    }
+  },
+  "result": {
+    "item": "underneathtime:gear_leggings",
+    "count": 1
+  }
+}

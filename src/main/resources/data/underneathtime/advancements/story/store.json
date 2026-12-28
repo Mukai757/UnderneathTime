@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/hourglass_1",
+  "display": {
+    "icon": {
+      "item": "underneathtime:hourglass_1"
+    },
+    "title": {
+      "text": "替未来的自己保管"
+    },
+    "description": {
+      "text": "灰烬里的人 · 手持沙漏，潜行右击存入最多 60 秒，普通右击取回。时间银行允许更大额的存取。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

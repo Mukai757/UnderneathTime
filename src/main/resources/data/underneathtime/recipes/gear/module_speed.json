@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " a ",
+    "lpr",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:sugar"
+    },
+    "b": {
+      "item": "minecraft:rabbit_hide"
+    },
+    "l": {
+      "item": "underneathtime:brass_plate"
+    },
+    "p": {
+      "item": "underneathtime:gear_socket"
+    },
+    "r": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "underneathtime:module_speed",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OO",
+    "Oy"
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "y": {
+      "item": "minecraft:stone_bricks"
+    }
+  },
+  "result": {
+    "item": "underneathtime:obsidian_bricks",
+    "count": 8
+  }
+}

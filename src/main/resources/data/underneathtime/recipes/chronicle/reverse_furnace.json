@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "lDl",
+    "MFM",
+    "YZY"
+  ],
+  "key": {
+    "l": {
+      "item": "underneathtime:light_spool"
+    },
+    "D": {
+      "item": "underneathtime:time_diamond"
+    },
+    "M": {
+      "item": "underneathtime:space_alloy"
+    },
+    "F": {
+      "item": "underneathtime:paradox_furnace"
+    },
+    "Y": {
+      "item": "underneathtime:orbital_gear"
+    },
+    "Z": {
+      "item": "underneathtime:chrono_ingot"
+    }
+  },
+  "result": {
+    "item": "underneathtime:reverse_furnace",
+    "count": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/umbra_seal",
+  "display": {
+    "icon": {
+      "item": "underneathtime:umbra_seal"
+    },
+    "title": {
+      "text": "无影列车长"
+    },
+    "description": {
+      "text": "无影列车 · 击败列车长。最后一阶段预警缩短。拿到星核，前往第三座城。"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

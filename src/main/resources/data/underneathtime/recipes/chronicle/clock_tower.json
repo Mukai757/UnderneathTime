@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "qlq",
+    "YKY",
+    "hah"
+  ],
+  "key": {
+    "q": {
+      "item": "underneathtime:zenith_prism"
+    },
+    "l": {
+      "item": "underneathtime:light_spool"
+    },
+    "Y": {
+      "item": "underneathtime:orbital_gear"
+    },
+    "K": {
+      "item": "underneathtime:station_clock"
+    },
+    "h": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "a": {
+      "item": "underneathtime:star_core"
+    }
+  },
+  "result": {
+    "item": "underneathtime:clock_tower",
+    "count": 1
+  }
+}

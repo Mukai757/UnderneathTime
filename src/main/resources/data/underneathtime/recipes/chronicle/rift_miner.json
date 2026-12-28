@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "shs",
+    "uzu",
+    "MaM"
+  ],
+  "key": {
+    "s": {
+      "item": "underneathtime:spacetime_alloy"
+    },
+    "h": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "u": {
+      "item": "underneathtime:void_crystal"
+    },
+    "z": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "M": {
+      "item": "underneathtime:space_alloy"
+    },
+    "a": {
+      "item": "underneathtime:star_core"
+    }
+  },
+  "result": {
+    "item": "underneathtime:rift_miner",
+    "count": 1
+  }
+}

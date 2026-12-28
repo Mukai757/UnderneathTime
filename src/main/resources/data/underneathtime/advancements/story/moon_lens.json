@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/pedestal",
+  "display": {
+    "icon": {
+      "item": "underneathtime:moon_lens"
+    },
+    "title": {
+      "text": "第一束光"
+    },
+    "description": {
+      "text": "露天观测者 · 选择第一束光。基座各放一份，合计两时之砂与两玻璃。用原版时钟点核心，制成两枚月相透镜。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

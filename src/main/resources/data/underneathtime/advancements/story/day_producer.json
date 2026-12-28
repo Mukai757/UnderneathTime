@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/horizon_plate",
+  "display": {
+    "icon": {
+      "item": "underneathtime:day_producer"
+    },
+    "title": {
+      "text": "一天之内"
+    },
+    "description": {
+      "text": "天穹的背面 · 建日级集时器。高阶设备必须有足够的启动库存，联通管道后也要留出基座的位置。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " m",
+    "st"
+  ],
+  "key": {
+    "m": {
+      "item": "underneathtime:moon_lens"
+    },
+    "s": {
+      "item": "underneathtime:gear_socket"
+    },
+    "t": {
+      "item": "underneathtime:time_diamond"
+    }
+  },
+  "result": {
+    "item": "underneathtime:gear_rift_dagger",
+    "count": 1
+  }
+}

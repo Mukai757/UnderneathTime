@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:challenge/survive2",
+  "display": {
+    "icon": {
+      "item": "minecraft:clock"
+    },
+    "title": {
+      "text": "持续挑战 3"
+    },
+    "description": {
+      "text": "挑战者 · 在线 300 小时"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/end",
+  "display": {
+    "icon": {
+      "item": "underneathtime:void_crystal"
+    },
+    "title": {
+      "text": "看不见的矿脉"
+    },
+    "description": {
+      "text": "天穹的背面 · 在末地岛用钻石级镐取虚空晶。用空之尘和紫颂果也能织造。将矿物带回工业区。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

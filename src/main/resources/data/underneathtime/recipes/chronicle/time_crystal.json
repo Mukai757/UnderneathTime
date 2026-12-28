@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "underneathtime:time_sand"
+    },
+    {
+      "item": "underneathtime:time_sand"
+    },
+    {
+      "item": "underneathtime:time_sand"
+    },
+    {
+      "item": "underneathtime:time_sand"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "result": {
+    "item": "underneathtime:time_crystal",
+    "count": 1
+  }
+}

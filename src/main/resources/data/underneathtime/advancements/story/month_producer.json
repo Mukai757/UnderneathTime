@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/work_rift_miner",
+  "display": {
+    "icon": {
+      "item": "underneathtime:month_producer"
+    },
+    "title": {
+      "text": "一轮月相"
+    },
+    "description": {
+      "text": "天穹的背面 · 制作月级集时器。三十天的光阴可以在一次机械脉冲内抵达。准备修建蒸馏塔。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

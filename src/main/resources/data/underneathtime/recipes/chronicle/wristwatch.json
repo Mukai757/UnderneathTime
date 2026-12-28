@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    "UKU",
+    " M "
+  ],
+  "key": {
+    "M": {
+      "item": "underneathtime:space_alloy"
+    },
+    "U": {
+      "item": "underneathtime:space_coil"
+    },
+    "K": {
+      "item": "minecraft:clock"
+    }
+  },
+  "result": {
+    "item": "underneathtime:wristwatch",
+    "count": 1
+  }
+}

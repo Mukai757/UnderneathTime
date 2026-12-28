@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aca",
+    "bpb",
+    "aUa"
+  ],
+  "key": {
+    "a": {
+      "item": "underneathtime:void_frame"
+    },
+    "c": {
+      "item": "underneathtime:midnight"
+    },
+    "b": {
+      "item": "underneathtime:spacetime_alloy"
+    },
+    "p": {
+      "item": "underneathtime:space_producer_4"
+    },
+    "U": {
+      "item": "underneathtime:space_coil"
+    }
+  },
+  "result": {
+    "item": "underneathtime:space_producer_5",
+    "count": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/hour_producer",
+  "display": {
+    "icon": {
+      "item": "underneathtime:paradox_furnace"
+    },
+    "title": {
+      "text": "悖论的温度"
+    },
+    "description": {
+      "text": "无影列车 · 造悖论熔炉。先磨碎黑曜石得到悖论尘，再将两份尘和末影珍珠投入炉内。每次有两成概率失败。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

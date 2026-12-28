@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.png binary
+*.jpg binary
+*.webp binary
+*.jar binary
+*.nbt binary
+*.npz binary
+*.utc binary
+*.woff2 binary
+*.html linguist-documentation
+src/main/resources/**/*.json linguist-generated=true

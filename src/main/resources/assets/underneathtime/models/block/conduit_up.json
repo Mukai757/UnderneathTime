@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "underneathtime:block/conduit",
+    "m0": "underneathtime:block/lun_pipe",
+    "m1": "underneathtime:block/lun_bands",
+    "m2": "underneathtime:block/lun_nightstone"
+  },
+  "elements": [
+    {"from":[5.82,11,5.82],"to":[10.18,16,10.18],"faces":{"north":{"texture":"#m0","uv":[0,0,16,16],"forge_data":{"block_light":7,"sky_light":7,"ambient_occlusion":false}},"east":{"texture":"#m0","uv":[0,0,16,16],"forge_data":{"block_light":7,"sky_light":7,"ambient_occlusion":false}},"south":{"texture":"#m0","uv":[0,0,16,16],"forge_data":{"block_light":7,"sky_light":7,"ambient_occlusion":false}},"west":{"texture":"#m0","uv":[0,0,16,16],"forge_data":{"block_light":7,"sky_light":7,"ambient_occlusion":false}}}},
+    {"from":[5.25,14.25,5.25],"to":[10.75,15.45,10.75],"faces":{"north":{"texture":"#m1","uv":[2,8,14,10]},"east":{"texture":"#m1","uv":[2,8,14,10]},"south":{"texture":"#m1","uv":[2,8,14,10]},"west":{"texture":"#m1","uv":[2,8,14,10]},"up":{"texture":"#m2","uv":[0,0,16,16]},"down":{"texture":"#m2","uv":[0,0,16,16]}}}
+  ]
+}

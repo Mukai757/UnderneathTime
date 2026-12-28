@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BLB",
+    "PHP",
+    "BDB"
+  ],
+  "key": {
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "L": {
+      "item": "underneathtime:moon_lens"
+    },
+    "P": {
+      "item": "minecraft:glass"
+    },
+    "H": {
+      "type": "underneathtime:empty_vessel",
+      "item": "underneathtime:hourglass_2"
+    },
+    "D": {
+      "item": "underneathtime:time_diamond"
+    }
+  },
+  "result": {
+    "item": "underneathtime:hourglass_3",
+    "count": 1
+  }
+}

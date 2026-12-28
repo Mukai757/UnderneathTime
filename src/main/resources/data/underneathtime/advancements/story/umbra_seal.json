@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/void_pearl",
+  "display": {
+    "icon": {
+      "item": "underneathtime:umbra_seal"
+    },
+    "title": {
+      "text": "影子过站"
+    },
+    "description": {
+      "text": "无影列车 · 完成影子过站仪式。列车长守在二世界。准备远程武器，金色平行线出现时往侧面跑。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

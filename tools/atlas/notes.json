@@ -1,0 +1,82 @@
+{
+  "liber": [
+    ["随身手册", "登录时留意背包里的书。丢失时用书和红石粉无序合成，随后在书里签约，按主线领取奖励。", ["time_fragment", "astrolabe"]]
+  ],
+  "timesand_ore": [
+    ["主世界群系 · Y 0 至 66", "在普通石层用铁镐或更高级镐开采。精准采集保留矿石，用时运镐能增加时之砂掉落。", ["time_sand"]]
+  ],
+  "deep_time_ore": [
+    ["主世界群系 · Y −62 至 −4", "钻石镐起步。精准采集保留矿石，时运可提高时间钻石的掉落量。", ["time_diamond"]]
+  ],
+  "void_ore": [
+    ["末地群系 · Y 2 至 80", "在岛屿的末地石中寻找，用钻石镐或更高级镐开采。精准采集保留矿石，时运可增产。", ["void_crystal"]]
+  ],
+  "time_sand": [
+    ["石层起步", "用铁镐或更高级镐挖时砂矿。找不到矿脉时，把紫水晶碎片交给时间磨粉机，一片可换三份砂。", ["timesand_ore", "minecraft:amethyst_shard", "time_pulverizer"]]
+  ],
+  "time_diamond": [
+    ["深层开采", "深层时隙晶矿直接掉落。用合适工具开采钻石矿石，未附精准采集时还有 1/8 的机会额外得到一枚。", ["deep_time_ore", "minecraft:diamond_ore", "minecraft:deepslate_diamond_ore"]],
+    ["宝箱与试炼", "原版宝箱另有 5% 的机会出现，村庄与补给箱除外。也留意回声卫士倒下的地方。", ["echo_seal", "rift_key"]]
+  ],
+  "void_crystal": [
+    ["末地开采", "在末地岛内部寻找虚空矿，用钻石镐开采。别把最后一枚用光，裂隙采矿机能用它再生。", ["void_ore", "rift_miner", "minecraft:ender_pearl"]]
+  ],
+  "chronostice": [
+    ["野外花丛", "在主世界群系寻找时隙花。也能用时间碎片、时之砂和蒲公英合成，种下一片花田。", ["chronostice_petals", "minecraft:bone_meal"]]
+  ],
+  "chronostice_petals": [
+    ["采花", "右击成熟的时隙花可采到 1 至 2 片。夜间生长较快，也可用骨粉催熟。", ["chronostice", "minecraft:bone_meal"]]
+  ],
+  "time_fragment": [
+    ["星盘与天降", "每种星象首次记录奖励两枚。签约后每 180 秒在露天有机会看到碎片落下，留意附近发光的物品。", ["astrolabe"]],
+    ["宝箱与试炼", "原版宝箱有 40% 的机会额外生成 1 至 3 枚。三位试炼首领再次战胜后，分别可获 4、8、12 枚。", ["echo_seal", "umbra_seal", "abyss_seal"]]
+  ],
+  "hourglass_1": [
+    ["制图师 · 新手", "可能刷出交易，基础报价为 4 枚绿宝石。", ["minecraft:emerald"]]
+  ],
+  "hourglass_2": [
+    ["原版宝箱", "每张原版宝箱战利品表有 15% 的机会追加一只。", []]
+  ],
+  "time_crystal": [
+    ["制图师 · 学徒", "可能刷出交易，基础报价为 6 枚绿宝石。", ["minecraft:emerald"]]
+  ],
+  "spectacles": [
+    ["原版宝箱", "村庄与补给箱除外，有 4% 的机会额外出现。", []]
+  ],
+  "backtrack_compass": [
+    ["原版宝箱", "村庄与补给箱除外，有 7% 的机会额外出现。", []]
+  ],
+  "wristwatch": [
+    ["制图师 · 老手", "可能刷出交易，基础报价为 16 枚绿宝石。原版宝箱另有 7% 的机会出现，村庄与补给箱除外。", ["minecraft:emerald"]]
+  ],
+  "grand_watch": [
+    ["制图师 · 专家", "可能刷出交易，基础报价为 24 枚绿宝石。", ["minecraft:emerald"]]
+  ],
+  "fate_pocket_watch": [
+    ["制图师 · 大师", "可能刷出交易，基础报价为 32 枚绿宝石。原版宝箱另有 7% 的机会出现，村庄与补给箱除外。", ["minecraft:emerald"]]
+  ],
+  "chronoplasm_bucket": [
+    ["收集时间流体", "让集时器或日冕的罐中至少存有 1,000 mB，手持空桶与其交互。灌入机器时也要留足一桶空间。", ["second_producer", "minute_producer", "sundial", "conduit"]]
+  ],
+  "minecraft:diamond_ore": [
+    ["现场转化", "把一桶时间流体倒在钻石块旁边。流体源变为矿石，钻石块保留。取走整块矿石需要精准采集。", ["chronoplasm_bucket", "minecraft:diamond_block"]]
+  ],
+  "minecraft:iron_nugget": [
+    ["悖论熔炉的副产物", "每次运行有 20% 的机会只留下 3 枚铁粒。原料、时间流体和 FE 已消耗，下一次运行前须清空产物槽。", ["paradox_furnace"]]
+  ],
+  "chrono_ingot": [
+    ["初次战胜回声卫士", "一世界试炼。首次战胜可得两枚，后续量产要用织星机。", ["echo_seal", "rift_key", "star_loom"]]
+  ],
+  "void_pearl": [
+    ["二世界试炼", "无影列车长倒下时，记得查看现场掉落。", ["umbra_seal", "rift_key"]]
+  ],
+  "star_core": [
+    ["二、三世界试炼", "初次战胜无影列车长可得一枚。守夜人倒下时也留意地上的物品。", ["umbra_seal", "abyss_seal", "rift_key"]]
+  ],
+  "midnight": [
+    ["三世界试炼", "初次战胜守夜人会获得一枚。若要持续供应，可将昨日与明日一同放入时轴耦合器。", ["abyss_seal", "spindle"]]
+  ],
+  "eternity": [
+    ["挑战者 · 持续挑战 Ⅲ", "以挑战者身份累计达到 1,080,000 秒在线时间可获得一枚。制作路线见配方，日常推进无需等待 300 小时。", ["liber"]]
+  ]
+}

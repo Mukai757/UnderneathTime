@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cpc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "underneathtime:space_alloy"
+    },
+    "b": {
+      "item": "underneathtime:time_crystal"
+    },
+    "c": {
+      "item": "underneathtime:orbital_gear"
+    },
+    "p": {
+      "item": "underneathtime:second_producer"
+    }
+  },
+  "result": {
+    "item": "underneathtime:minute_producer",
+    "count": 1
+  }
+}

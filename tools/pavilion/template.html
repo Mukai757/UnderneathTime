@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b1733">
+<title>星穹观测台搭建图 · 时空深渊</title>
+<style>@@STYLES@@</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="sprites">
+  <symbol id="u-box" viewBox="0 0 24 24"><path d="M12 2 2 7v10l10 5 10-5V7zM2 7l10 5 10-5M12 12v10M7 4.5l10 5V14"/></symbol>
+  <symbol id="u-stacks" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="u-photo" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 18 6-6 4 4 3-3 6 6"/><circle cx="16" cy="9" r="2"/></symbol>
+  <symbol id="u-mark" viewBox="0 0 24 24"><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/><circle cx="12" cy="12" r="8"/><path d="m12 10 2 2-2 2-2-2z"/></symbol>
+  <symbol id="u-book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/><path d="M6 9h2m-2 4h2m8-4h2m-2 4h2"/></symbol>
+  <symbol id="u-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="u-reset" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 3 8M4 4v7h7"/></symbol>
+  <symbol id="u-rotate" viewBox="0 0 24 24"><path d="M7 7V3L2 8l5 5V9m0-2Q21 6 21 13t-16 4"/></symbol>
+  <symbol id="u-zoom" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+  <symbol id="u-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="u-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="u-up" viewBox="0 0 24 24"><path d="m5 15 7-7 7 7"/></symbol>
+  <symbol id="u-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="u-check" viewBox="0 0 24 24"><path d="m4 12 5 5L21 5"/></symbol>
+  <symbol id="u-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="u-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H3V5a2 2 0 0 1 2-2h11v2"/></symbol>
+  <symbol id="u-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18m6-18v18M3 9h18M3 15h18"/></symbol>
+  <symbol id="u-spark" viewBox="0 0 24 24"><path d="m12 1 2 8 7-5-5 7 7 1-7 2 5 7-7-5-2 7-2-7-7 5 5-7-7-2 7-1-5-7 7 5z"/></symbol>
+  <symbol id="u-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+  <symbol id="u-pin" viewBox="0 0 24 24"><path d="M19 10c0 6-7 12-7 12s-7-6-7-12a7 7 0 0 1 14 0z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+  <symbol id="u-done" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m7 12 3 3 7-7"/></symbol>
+</svg>
+<header id="mast">
+  <div class="brand">
+    <svg class="seal" viewBox="0 0 64 64" fill="none" stroke="currentColor" aria-hidden="true">
+      <circle cx="32" cy="33" r="27" stroke-opacity=".68"/><circle cx="32" cy="33" r="24" stroke-dasharray="1 4"/>
+      <path d="M32 2 62 32 32 62 2 32Z" stroke-opacity=".6"/><path fill="#0e2040" stroke-width="1.75" d="M15 31Q17 17 32 15q15 2 17 16zm4 1v14m5 0V32m15 0v14m5-14v14M16 46h32m-35 4h38"/>
+      <path d="M23 31q1-11 9-16 8 5 9 16M32 14v17m-20 3h40"/>
+      <path fill="#eafcff" stroke="#8fdfff" d="m32 4 1.6 6.4L40 12l-6.4 1.6L32 20l-1.6-6.4L24 12l6.4-1.6z"/>
+      <path fill="currentColor" d="m32 35 1.3 4 3 1-3 1-1.3 4-1.3-4-3-1 3-1z"/>
+    </svg>
+    <div><h1>星穹观测台</h1><div>时空深渊 <i></i> 搭建图</div></div>
+  </div>
+  <nav class="views" aria-label="观测台视图">
+    <button data-view="solid" aria-pressed="true"><svg><use href="#u-box"/></svg>立体沙盘</button>
+    <button data-view="plan" aria-pressed="false"><svg><use href="#u-stacks"/></svg>分层蓝图</button>
+    <button data-view="photo" aria-pressed="false"><svg><use href="#u-photo"/></svg>实景</button>
+  </nav>
+  <div class="tools">
+    <button id="originBtn" title="坐标参考与世界坐标换算"><svg><use href="#u-mark"/></svg><span>坐标<span id="refLabel"> · 祭坛</span></span></button>
+    <button id="helpBtn" title="搭建须知、模板指令与按键"><svg><use href="#u-book"/></svg><span>搭建须知</span></button>
+  </div>
+</header>
+<main>
+<div class="workspace">
+  <section id="stage" data-view="solid" aria-label="观测台建造视图">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <canvas id="map" tabindex="0" aria-label="交互建造图。拖动看四周，滚轮缩放，点方块查看放置方法，方向键切换层数与方向。"></canvas>
+    <div class="stagehead">
+      <div id="cut" class="pills" aria-label="立体显示范围">
+        <button data-cut="all" aria-pressed="true">全景</button>
+        <button data-cut="lower" aria-pressed="false">建到本层</button>
+        <button data-cut="slice" aria-pressed="false">仅本层</button>
+      </div>
+      <div id="planTools" hidden>
+        <button id="trace" aria-pressed="true" title="显示或隐藏上一层的淡色投影"><svg><use href="#u-stacks"/></svg>下层参照</button>
+        <button id="axes" aria-pressed="true" title="边缘格位坐标"><svg><use href="#u-grid"/></svg>刻度</button>
+      </div>
+      <div id="photoTools" class="pills" hidden></div>
+      <div id="targetTools" hidden><button id="toHouse"><svg><use href="#u-box"/></svg>返回全景</button><strong>五块祭坛与四块嵌板</strong></div>
+      <span id="dim"></span>
+      <button id="orb" aria-pressed="true" title="切换装饰天球示意，不计入用料"><svg><use href="#u-spark"/></svg>天球示意</button>
+    </div>
+    <button id="compass" title="正北朝上" aria-label="恢复北上南下的方位"><canvas id="dial"></canvas></button>
+    <div id="selection" class="info" hidden></div>
+    <div id="inspector" class="info" hidden></div>
+    <div id="hint" hidden role="status"></div>
+    <div class="floater">
+      <button id="quickFive" title="只看仪式所需位置与天球装饰"><svg><use href="#u-spark"/></svg>仪式只需五块</button>
+      <div id="action" class="toolstrip">
+        <button id="left" aria-label="向左转九十度" title="向左转九十度"><svg><use href="#u-rotate"/></svg></button>
+        <button id="right" aria-label="向右转九十度" title="向右转九十度"><svg class="flip"><use href="#u-rotate"/></svg></button>
+        <i></i>
+        <button id="out" title="缩小" aria-label="缩小"><svg><use href="#u-minus"/></svg></button>
+        <button id="scale" title="恢复初始缩放">100%</button>
+        <button id="in" title="放大" aria-label="放大"><svg><use href="#u-plus"/></svg></button>
+        <i></i>
+        <button id="reset" title="重置视角与平移" aria-label="重置视角"><svg><use href="#u-reset"/></svg></button>
+        <button id="focus" title="展开或收起图纸" aria-label="展开或收起图纸" aria-pressed="false"><svg><use href="#u-zoom"/></svg></button>
+      </div>
+      <span id="motionHint"></span>
+    </div>
+    <div id="photoCaption" hidden></div>
+    <div id="hot" aria-hidden="true"></div>
+  </section>
+  <section id="timeline" aria-label="楼层与进度">
+    <div class="level-row">
+      <div class="stepper">
+        <button id="prev" aria-label="向下移一层" title="向下移一层"><svg><use href="#u-prev"/></svg></button>
+        <button id="layerJump" title="在蓝图中查看当前层"><span>第 <b id="level">01</b> 层</span></button>
+        <button id="next" aria-label="向上移一层" title="向上移一层"><svg class="flip"><use href="#u-prev"/></svg></button>
+      </div>
+      <div id="layerText"></div>
+      <button id="mark" aria-pressed="false"><svg><use href="#u-check"/></svg><span>标记本层已建</span></button>
+    </div>
+    <div id="levels" role="group" aria-label="点击切换对应高度，柱高表示方块数"></div>
+  </section>
+</div>
+<aside id="paper">
+  <div class="paperhead">
+    <div class="paper-nav">
+      <button data-panel="stock" aria-pressed="true"><svg><use href="#u-box"/></svg>用料清单</button>
+      <button data-panel="points" aria-pressed="false"><svg><use href="#u-spark"/></svg>祭坛定位</button>
+    </div>
+  </div>
+  <section id="stock">
+    <div id="counts"></div>
+    <div id="scopes" class="pills">
+      <button data-scope="all" aria-pressed="true">整座</button>
+      <button data-scope="layer" aria-pressed="false">本层</button>
+      <button data-scope="left" aria-pressed="false">还需</button>
+    </div>
+    <div class="filter">
+      <label><svg><use href="#u-search"/></svg><input id="search" type="search" inputmode="search" spellcheck="false" autocomplete="off" placeholder="查材料名或方块 ID" aria-label="搜索材料"></label>
+      <button id="listBtn" title="复制这份材料清单" aria-label="打开可复制材料清单"><svg><use href="#u-copy"/></svg></button>
+    </div>
+    <div id="stockRows" class="scroll"></div>
+    <div id="stockFoot"></div>
+  </section>
+  <section id="points" class="scroll" hidden>
+    <div id="locateIntro">
+      <button id="justNine"><svg><use href="#u-mark"/></svg>只看九处</button>
+      <button id="refPoint" title="切换坐标参照点"></button>
+    </div>
+    <div id="locations"></div>
+    <div class="note">
+      <h3>天球为什么没有出现？</h3>
+      <p>请靠近祭坛，确认附近区块已加载，粒子效果高于「最少」。天球成形前，手持星砂嵌板，蓝光指示缺少的位置，金光表示就位。</p>
+    </div>
+  </section>
+  <div id="tracker">
+    <div><span id="meterLabel"></span><button id="undo" title="查看已建楼层或清空进度">管理进度</button></div>
+    <div id="progress"><span></span></div>
+  </div>
+</aside>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <div class="modal-head"><h2 id="modalTitle"></h2><button id="closeModal" aria-label="关闭"><svg><use href="#u-close"/></svg></button></div>
+  <div id="modalBody"></div>
+</dialog>
+<noscript>请在本地浏览器中允许 JavaScript，然后重新打开搭建图。时流祭坛正上方要留空，时砂基座与祭坛同高，东西南北各距两格。</noscript>
+<script type="application/json" id="structure">@@STRUCTURE@@</script>
+<script>
+'use strict';
+const D=JSON.parse(document.getElementById('structure').textContent);
+@@SHAPES@@
+@@LENS@@
+@@MAIN@@
+</script>
+</body>
+</html>
+

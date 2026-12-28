@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "underneathtime:block/conduit",
+    "m0": "underneathtime:block/conduit"
+  },
+  "elements": [
+    {"from":[5,5,5],"to":[11,11,11],"faces":{"north":{"texture":"#m0","uv":[0,0,16,16],"forge_data":{"block_light":5,"sky_light":5,"ambient_occlusion":false}},"east":{"texture":"#m0","uv":[0,0,16,16],"forge_data":{"block_light":5,"sky_light":5,"ambient_occlusion":false}},"south":{"texture":"#m0","uv":[0,0,16,16],"forge_data":{"block_light":5,"sky_light":5,"ambient_occlusion":false}},"west":{"texture":"#m0","uv":[0,0,16,16],"forge_data":{"block_light":5,"sky_light":5,"ambient_occlusion":false}},"up":{"texture":"#m0","uv":[0,0,16,16],"forge_data":{"block_light":5,"sky_light":5,"ambient_occlusion":false}},"down":{"texture":"#m0","uv":[0,0,16,16],"forge_data":{"block_light":5,"sky_light":5,"ambient_occlusion":false}}}}
+  ]
+}

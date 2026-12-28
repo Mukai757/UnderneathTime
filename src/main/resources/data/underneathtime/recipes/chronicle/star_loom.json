@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MWM",
+    "LXL",
+    "MYM"
+  ],
+  "key": {
+    "M": {
+      "item": "underneathtime:space_alloy"
+    },
+    "W": {
+      "item": "underneathtime:resonant_wire"
+    },
+    "L": {
+      "item": "underneathtime:moon_lens"
+    },
+    "X": {
+      "item": "underneathtime:brass_casing"
+    },
+    "Y": {
+      "item": "underneathtime:orbital_gear"
+    }
+  },
+  "result": {
+    "item": "underneathtime:star_loom",
+    "count": 1
+  }
+}

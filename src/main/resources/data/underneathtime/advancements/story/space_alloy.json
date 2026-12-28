@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/alloy_press",
+  "display": {
+    "icon": {
+      "item": "underneathtime:space_alloy"
+    },
+    "title": {
+      "text": "双生金属"
+    },
+    "description": {
+      "text": "黄铜与潮汐 · 两铁锭与两空之尘辊压为两块空间合金。矿港的夜班工程师用它把轨道铺到地平线之外。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

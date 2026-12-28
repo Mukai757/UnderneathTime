@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/yesterday",
+  "display": {
+    "icon": {
+      "item": "underneathtime:tomorrow"
+    },
+    "title": {
+      "text": "向未来索取"
+    },
+    "description": {
+      "text": "第十三刻 · 蒸馏虚空珠和天顶棱镜，获得明日。做两组，为仪式和耦合各留一组。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

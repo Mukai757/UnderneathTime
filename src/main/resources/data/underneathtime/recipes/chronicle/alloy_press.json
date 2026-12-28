@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BjB",
+    "IXI",
+    "BUW"
+  ],
+  "key": {
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "j": {
+      "item": "minecraft:piston"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "X": {
+      "item": "underneathtime:brass_casing"
+    },
+    "U": {
+      "item": "underneathtime:space_coil"
+    },
+    "W": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "underneathtime:alloy_press",
+    "count": 1
+  }
+}

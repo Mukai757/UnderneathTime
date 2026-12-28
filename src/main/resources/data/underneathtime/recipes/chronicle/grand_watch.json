@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ZlZ",
+    "YKY",
+    "ZlZ"
+  ],
+  "key": {
+    "Z": {
+      "item": "underneathtime:chrono_ingot"
+    },
+    "l": {
+      "item": "underneathtime:light_spool"
+    },
+    "Y": {
+      "item": "underneathtime:orbital_gear"
+    },
+    "K": {
+      "type": "underneathtime:empty_vessel",
+      "item": "underneathtime:wristwatch"
+    }
+  },
+  "result": {
+    "item": "underneathtime:grand_watch",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "PTP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:glass"
+    },
+    "T": {
+      "item": "underneathtime:time_crystal"
+    }
+  },
+  "result": {
+    "item": "underneathtime:rift_glass",
+    "count": 8
+  }
+}

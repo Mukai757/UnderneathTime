@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DDD",
+    "DxD",
+    "DDD"
+  ],
+  "key": {
+    "D": {
+      "item": "underneathtime:time_diamond"
+    },
+    "x": {
+      "item": "minecraft:glass_bottle"
+    }
+  },
+  "result": {
+    "item": "underneathtime:time_capsule",
+    "count": 1
+  }
+}

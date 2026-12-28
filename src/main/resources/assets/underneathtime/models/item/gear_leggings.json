@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "underneathtime:item/gear_leggings"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "underneathtime:gear_active": 1
+      },
+      "model": "underneathtime:item/gear_leggings_active"
+    }
+  ]
+}

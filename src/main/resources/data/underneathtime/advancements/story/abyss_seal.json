@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/midnight",
+  "display": {
+    "icon": {
+      "item": "underneathtime:abyss_seal"
+    },
+    "title": {
+      "text": "终站报时"
+    },
+    "description": {
+      "text": "第十三刻 · 祭坛以星核为引，时空合金、昨日、明日与天顶棱镜各一。请到三世界城外，迎接最后一位守夜人。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

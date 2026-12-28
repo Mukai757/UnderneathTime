@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/echo_seal",
+  "display": {
+    "icon": {
+      "item": "underneathtime:echo_seal"
+    },
+    "title": {
+      "text": "回声卫士"
+    },
+    "description": {
+      "text": "六小时的车票 · 在一世界野外用钥匙唤醒卫士。离开红圈，赶进蓝圈。胜利后你会收到七小时，足够支付一张旧票。"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

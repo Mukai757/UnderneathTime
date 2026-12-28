@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/abyss_seal",
+  "display": {
+    "icon": {
+      "item": "underneathtime:abyss_seal"
+    },
+    "title": {
+      "text": "把钟拨到十三"
+    },
+    "description": {
+      "text": "第十三刻 · 主手钥匙，副手终站封印。守夜人在最后一段血量会缩短预警。保持机动，优先留出靠近蓝圈的体力。"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

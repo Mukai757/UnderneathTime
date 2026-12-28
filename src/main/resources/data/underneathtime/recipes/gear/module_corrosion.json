@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " a ",
+    "lpr",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    "b": {
+      "item": "minecraft:magma_cream"
+    },
+    "l": {
+      "item": "underneathtime:time_crystal"
+    },
+    "p": {
+      "item": "underneathtime:gear_socket"
+    },
+    "r": {
+      "item": "underneathtime:space_coil"
+    }
+  },
+  "result": {
+    "item": "underneathtime:module_corrosion",
+    "count": 1
+  }
+}

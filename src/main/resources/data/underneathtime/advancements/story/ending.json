@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/eternity",
+  "display": {
+    "icon": {
+      "item": "underneathtime:eternal_watch"
+    },
+    "title": {
+      "text": "写在钟面的背后"
+    },
+    "description": {
+      "text": "第十三刻 · 在这里决定时钟接下来的走向。三种结局都保留世界和物资，星盘可以继续使用。"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " a ",
+    "lpr",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:rabbit_foot"
+    },
+    "b": {
+      "item": "minecraft:feather"
+    },
+    "l": {
+      "item": "underneathtime:brass_plate"
+    },
+    "p": {
+      "item": "underneathtime:gear_socket"
+    },
+    "r": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "underneathtime:module_jump",
+    "count": 1
+  }
+}

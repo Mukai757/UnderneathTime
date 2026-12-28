@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "underneathtime:timesand_ore",
+    "underneathtime:deep_time_ore",
+    "underneathtime:void_ore"
+  ]
+}

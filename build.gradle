@@ -1,0 +1,99 @@
+plugins {
+    id 'java'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+group = 'cn.mukai'
+version = '1.0.0'
+base.archivesName = 'underneathtime-1.20.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    copyIdeResources = true
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            property 'forge.enabledGameTestNamespaces', 'underneathtime'
+            mods {
+                underneathtime { source sourceSets.main }
+            }
+        }
+        client {
+            args '--width', '1280', '--height', '720'
+            jvmArgs '-Xmx5G', '-Dfile.encoding=UTF-8'
+        }
+        server { args '--nogui' }
+        gameTestServer { }
+    }
+}
+repositories {
+    mavenCentral()
+    maven { name = 'Jared'; url = 'https://maven.blamejared.com'; content { includeGroup 'mezz.jei' } }
+}
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.10'
+    if (project.hasProperty('jeiDir')) {
+        compileOnly fileTree(dir: project.property('jeiDir'), include: ['jei-1.20.1-*-api-15.75.0.244.jar'])
+    } else {
+        compileOnly 'mezz.jei:jei-1.20.1-common-api:15.75.0.244'
+        compileOnly 'mezz.jei:jei-1.20.1-forge-api:15.75.0.244'
+    }
+}
+if (project.hasProperty('withJei')) {
+    if (project.hasProperty('preview')) sourceSets.main.java.srcDir 'src/jeiAudit/java'
+    repositories { flatDir { dirs project.property('jeiDir') } }
+    dependencies {
+        runtimeOnly fg.deobf('mezz.jei:jei-1.20.1-forge:15.75.0.244')
+        runtimeOnly fg.deobf('mezz.config:mezz_config-1.20.1-forge:0.7.6')
+    }
+}
+if (project.hasProperty('noJei')) {
+    sourceSets.main.java.exclude 'cn/mukai/underneathtime/compat/**'
+}
+if (project.hasProperty('qa')) {
+    sourceSets.main.java.srcDir 'src/gametest/java'
+    sourceSets.main.resources.srcDir 'src/gametest/resources'
+}
+if (project.hasProperty('preview')) {
+    sourceSets.main.java.srcDir 'src/preview/java'
+}
+if (project.hasProperty('railway') || project.hasProperty('packAudit')) {
+    if (!file('../pack/parts/railway/src/main/java').isDirectory()) {
+        throw new GradleException('Use the TomorrowLoop checkout with its mod submodule for -Prailway or -PpackAudit.')
+    }
+}
+if (project.hasProperty('railway') && project.hasProperty('packAudit')) {
+    throw new GradleException('Build the railway and audit artifacts in separate Gradle invocations.')
+}
+if (project.hasProperty('railway')) {
+    sourceSets.main.java.srcDir '../pack/parts/railway/src/main/java'
+    sourceSets.main.resources.setSrcDirs(['../pack/parts/railway/src/main/resources'])
+}
+if (project.hasProperty('packAudit')) {
+    sourceSets.main.java.srcDir '../pack/qa/java'
+    sourceSets.main.java.srcDir '../pack/parts/railway/src/main/java'
+    sourceSets.main.resources.setSrcDirs(['../pack/qa/resources'])
+}
+tasks.named('jar', Jar).configure {
+    if (project.hasProperty('railway')) {
+        archiveBaseName.set('utline-1.20.1')
+        include 'cn/mukai/utline/**','META-INF/mods.toml','pack.mcmeta','assets/utline/**','data/utline/**'
+    }
+    if (project.hasProperty('packAudit')) {
+        archiveBaseName.set('utpackaudit')
+        include 'cn/mukai/utprobe/**','META-INF/mods.toml','pack.mcmeta'
+    }
+    exclude 'cn/mukai/underneathtime/test/**', 'cn/mukai/underneathtime/preview/**', 'data/underneathtime/structures/empty.nbt'
+    manifest { attributes(['Implementation-Title': project.name, 'Implementation-Version': project.version]) }
+    finalizedBy 'reobfJar'
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+tasks.register('writeClasspath') {
+    doLast {
+        file("build").mkdirs()
+        file("build/dev-classpath.txt").text = sourceSets.main.compileClasspath.asPath
+    }
+}

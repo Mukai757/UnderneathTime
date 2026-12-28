@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/tomorrow",
+  "display": {
+    "icon": {
+      "item": "underneathtime:midnight"
+    },
+    "title": {
+      "text": "最后一分钟"
+    },
+    "description": {
+      "text": "第十三刻 · 耦合昨日与明日。午夜是两日之间一条极窄的接缝。让它稳定至少 30 秒。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

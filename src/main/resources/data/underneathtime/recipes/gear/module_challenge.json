@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " a ",
+    "lpr",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "b": {
+      "item": "minecraft:emerald"
+    },
+    "l": {
+      "item": "underneathtime:chrono_ingot"
+    },
+    "p": {
+      "item": "underneathtime:gear_socket"
+    },
+    "r": {
+      "item": "underneathtime:moon_lens"
+    }
+  },
+  "result": {
+    "item": "underneathtime:module_challenge",
+    "count": 1
+  }
+}

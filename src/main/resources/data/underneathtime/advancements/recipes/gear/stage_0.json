@@ -1,0 +1,39 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "obtained": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:brass_plate"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtained"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "underneathtime:gear/gear_socket",
+      "underneathtime:gear/module_stability",
+      "underneathtime:gear/module_repair",
+      "underneathtime:gear/module_overclock",
+      "underneathtime:gear/module_greed",
+      "underneathtime:gear/module_execution",
+      "underneathtime:gear/module_launch",
+      "underneathtime:gear/module_crush",
+      "underneathtime:gear/module_convert",
+      "underneathtime:gear/module_knowledge",
+      "underneathtime:gear/module_speed",
+      "underneathtime:gear/module_lantern",
+      "underneathtime:gear/module_jump"
+    ]
+  }
+}

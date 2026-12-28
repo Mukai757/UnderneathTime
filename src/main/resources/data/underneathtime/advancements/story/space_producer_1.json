@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/nether",
+  "display": {
+    "icon": {
+      "item": "underneathtime:space_producer_1"
+    },
+    "title": {
+      "text": "十倍磁场"
+    },
+    "description": {
+      "text": "无影列车 · 升级到二级空间燃机。燃烧效率与缓冲上限上升，留意库存满时燃烧会暂停。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

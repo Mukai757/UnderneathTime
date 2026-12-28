@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/astrolabe",
+  "display": {
+    "icon": {
+      "item": "underneathtime:dawn_dial"
+    },
+    "title": {
+      "text": "曙光从哪边来"
+    },
+    "description": {
+      "text": "露天观测者 · 白天在无遮挡的天空下观测曙光。三个环可以向两侧拨动。相应仪式此后不受时间限制。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

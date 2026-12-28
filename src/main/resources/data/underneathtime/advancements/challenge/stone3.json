@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:challenge/stone2",
+  "display": {
+    "icon": {
+      "item": "underneathtime:gear_pickaxe"
+    },
+    "title": {
+      "text": "矿产狂魔 3"
+    },
+    "description": {
+      "text": "挑战者 · 挖石五万次"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

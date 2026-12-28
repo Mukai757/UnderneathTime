@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/sign",
+  "display": {
+    "icon": {
+      "item": "minecraft:paper"
+    },
+    "title": {
+      "text": "六声赋格"
+    },
+    "description": {
+      "text": "每秒轻敲一次节拍器，连续六次。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

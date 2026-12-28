@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " p ",
+    "FpF",
+    " p "
+  ],
+  "key": {
+    "p": {
+      "item": "minecraft:paper"
+    },
+    "F": {
+      "item": "underneathtime:time_fragment"
+    }
+  },
+  "result": {
+    "item": "underneathtime:return_scroll",
+    "count": 2
+  }
+}

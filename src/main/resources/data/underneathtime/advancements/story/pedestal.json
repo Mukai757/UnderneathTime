@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/time_altar",
+  "display": {
+    "icon": {
+      "item": "underneathtime:pedestal"
+    },
+    "title": {
+      "text": "四盏灯"
+    },
+    "description": {
+      "text": "露天观测者 · 四座基座各收一份材料。再次右击会取回。空手点核心查看仪式，缺基座时手持材料点核心可见光点。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "lZl",
+    "TcT",
+    "lZl"
+  ],
+  "key": {
+    "l": {
+      "item": "underneathtime:light_spool"
+    },
+    "Z": {
+      "item": "underneathtime:chrono_ingot"
+    },
+    "T": {
+      "item": "underneathtime:time_crystal"
+    },
+    "c": {
+      "item": "minecraft:compass"
+    }
+  },
+  "result": {
+    "item": "underneathtime:memory_locket",
+    "count": 1
+  }
+}

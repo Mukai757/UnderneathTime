@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aca",
+    "bpb",
+    "aUa"
+  ],
+  "key": {
+    "a": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "c": {
+      "item": "underneathtime:void_crystal"
+    },
+    "b": {
+      "item": "underneathtime:chrono_ingot"
+    },
+    "p": {
+      "item": "underneathtime:space_producer_2"
+    },
+    "U": {
+      "item": "underneathtime:space_coil"
+    }
+  },
+  "result": {
+    "item": "underneathtime:space_producer_3",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aca",
+    "bpb",
+    "aUa"
+  ],
+  "key": {
+    "a": {
+      "item": "underneathtime:space_alloy"
+    },
+    "c": {
+      "item": "underneathtime:orbital_gear"
+    },
+    "b": {
+      "item": "underneathtime:time_crystal"
+    },
+    "p": {
+      "item": "underneathtime:space_producer_0"
+    },
+    "U": {
+      "item": "underneathtime:space_coil"
+    }
+  },
+  "result": {
+    "item": "underneathtime:space_producer_1",
+    "count": 1
+  }
+}

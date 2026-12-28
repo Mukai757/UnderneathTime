@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "hWh",
+    "lcl",
+    "BXB"
+  ],
+  "key": {
+    "h": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "W": {
+      "item": "underneathtime:resonant_wire"
+    },
+    "l": {
+      "item": "underneathtime:light_spool"
+    },
+    "c": {
+      "item": "minecraft:chest"
+    },
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "X": {
+      "item": "underneathtime:brass_casing"
+    }
+  },
+  "result": {
+    "item": "underneathtime:time_shop",
+    "count": 1
+  }
+}

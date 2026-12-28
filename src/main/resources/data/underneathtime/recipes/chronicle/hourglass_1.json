@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "www",
+    "PSP",
+    "www"
+  ],
+  "key": {
+    "w": {
+      "item": "minecraft:stick"
+    },
+    "P": {
+      "item": "minecraft:glass"
+    },
+    "S": {
+      "item": "minecraft:sand"
+    }
+  },
+  "result": {
+    "item": "underneathtime:hourglass_1",
+    "count": 1
+  }
+}

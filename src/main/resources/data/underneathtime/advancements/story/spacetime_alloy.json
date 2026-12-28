@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/spindle",
+  "display": {
+    "icon": {
+      "item": "underneathtime:spacetime_alloy"
+    },
+    "title": {
+      "text": "同时存在"
+    },
+    "description": {
+      "text": "天穹的背面 · 在耦合器中用两时锭与一视界板做出时空合金。右侧留出空间，避免产物堵塞。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

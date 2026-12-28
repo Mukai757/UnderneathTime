@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cpc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "underneathtime:chrono_ingot"
+    },
+    "b": {
+      "item": "underneathtime:time_diamond"
+    },
+    "c": {
+      "item": "underneathtime:light_spool"
+    },
+    "p": {
+      "item": "underneathtime:minute_producer"
+    }
+  },
+  "result": {
+    "item": "underneathtime:hour_producer",
+    "count": 1
+  }
+}

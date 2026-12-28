@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/distiller",
+  "display": {
+    "icon": {
+      "item": "underneathtime:yesterday"
+    },
+    "title": {
+      "text": "收集昨日"
+    },
+    "description": {
+      "text": "第十三刻 · 两枚时之晶体与两片记忆箔可蒸馏出昨日。逆流熔炉还原紫水晶块也能提供回响碎片。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

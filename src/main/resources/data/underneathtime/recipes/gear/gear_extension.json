@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " b ",
+    "lsc",
+    " b "
+  ],
+  "key": {
+    "b": {
+      "item": "underneathtime:space_alloy"
+    },
+    "l": {
+      "item": "underneathtime:moon_lens"
+    },
+    "s": {
+      "item": "underneathtime:gear_socket"
+    },
+    "c": {
+      "item": "underneathtime:chrono_ingot"
+    }
+  },
+  "result": {
+    "item": "underneathtime:gear_extension",
+    "count": 1
+  }
+}

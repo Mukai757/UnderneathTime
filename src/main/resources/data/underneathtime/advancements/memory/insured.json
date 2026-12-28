@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/sign",
+  "display": {
+    "icon": {
+      "item": "underneathtime:time_fragment"
+    },
+    "title": {
+      "text": "别怕，来得及"
+    },
+    "description": {
+      "text": "让时间银行赔付一次保险。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

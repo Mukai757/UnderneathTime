@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/nether",
+  "display": {
+    "icon": {
+      "item": "underneathtime:star_core"
+    },
+    "title": {
+      "text": "四相环城"
+    },
+    "description": {
+      "text": "天穹的背面 · 登上三世界的白石圆盘。城门有一块眼熟的金色踏板。东北广场的航线可以抵达空间站。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

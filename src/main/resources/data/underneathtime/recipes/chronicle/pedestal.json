@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    " y ",
+    "yyy"
+  ],
+  "key": {
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "y": {
+      "item": "minecraft:stone_bricks"
+    }
+  },
+  "result": {
+    "item": "underneathtime:pedestal",
+    "count": 4
+  }
+}

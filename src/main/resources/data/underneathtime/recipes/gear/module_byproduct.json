@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " a ",
+    "lpr",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:gold_nugget"
+    },
+    "b": {
+      "item": "minecraft:iron_nugget"
+    },
+    "l": {
+      "item": "underneathtime:time_crystal"
+    },
+    "p": {
+      "item": "underneathtime:gear_socket"
+    },
+    "r": {
+      "item": "underneathtime:space_coil"
+    }
+  },
+  "result": {
+    "item": "underneathtime:module_byproduct",
+    "count": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/first_drop",
+  "display": {
+    "icon": {
+      "item": "underneathtime:gear_socket"
+    },
+    "title": {
+      "text": "拆开附魔"
+    },
+    "description": {
+      "text": "六小时的车票 · 合成刻盘基板。按顺序安装模块，前置效果和副作用都会改变后续模块。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

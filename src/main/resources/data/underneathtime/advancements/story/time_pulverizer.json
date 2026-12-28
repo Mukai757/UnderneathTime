@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/first_flux",
+  "display": {
+    "icon": {
+      "item": "underneathtime:time_pulverizer"
+    },
+    "title": {
+      "text": "研钵的继承者"
+    },
+    "description": {
+      "text": "黄铜与潮汐 · 造时间磨粉机，让它同时接触两台生产机，或用双相导管一同接入。原料在左，右侧为产物。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

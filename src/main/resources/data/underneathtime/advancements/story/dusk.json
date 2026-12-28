@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/moon_lens",
+  "display": {
+    "icon": {
+      "item": "underneathtime:dusk_dial"
+    },
+    "title": {
+      "text": "潮水倒映落日"
+    },
+    "description": {
+      "text": "露天观测者 · 等到夜晚，再次手持星盘记录晚潮。同调时可少付四分之一仪式费用。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

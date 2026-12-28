@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  T",
+    " U ",
+    "Bw "
+  ],
+  "key": {
+    "T": {
+      "item": "underneathtime:time_crystal"
+    },
+    "U": {
+      "item": "underneathtime:space_coil"
+    },
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "w": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "underneathtime:rift_key",
+    "count": 1
+  }
+}

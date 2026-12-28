@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:challenge/rich2",
+  "display": {
+    "icon": {
+      "item": "underneathtime:time_diamond"
+    },
+    "title": {
+      "text": "生存保障 3"
+    },
+    "description": {
+      "text": "挑战者 · 余额达到六个月"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "criteria": {
+    "book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:liber"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "underneathtime:chronicle/liber",
+      "underneathtime:chronicle/time_sand",
+      "underneathtime:chronicle/time_crystal",
+      "underneathtime:chronicle/time_fragment",
+      "underneathtime:chronicle/brass_plate",
+      "underneathtime:chronicle/time_diamond",
+      "underneathtime:chronicle/hourglass_1",
+      "underneathtime:chronicle/hourglass_2",
+      "underneathtime:chronicle/hourglass_3",
+      "underneathtime:chronicle/wristwatch",
+      "underneathtime:chronicle/grand_watch",
+      "underneathtime:chronicle/space_coil",
+      "underneathtime:chronicle/brass_casing",
+      "underneathtime:chronicle/astrolabe",
+      "underneathtime:chronicle/pedestal",
+      "underneathtime:chronicle/time_altar",
+      "underneathtime:chronicle/time_binder",
+      "underneathtime:chronicle/conduit",
+      "underneathtime:chronicle/sundial",
+      "underneathtime:chronicle/metronome",
+      "underneathtime:chronicle/obsidian_bricks",
+      "underneathtime:chronicle/rift_glass",
+      "underneathtime:chronicle/station_clock",
+      "underneathtime:chronicle/star_inlay",
+      "underneathtime:chronicle/space_producer_0",
+      "underneathtime:chronicle/second_producer",
+      "underneathtime:chronicle/minute_producer",
+      "underneathtime:chronicle/space_producer_1",
+      "underneathtime:chronicle/hour_producer",
+      "underneathtime:chronicle/space_producer_2",
+      "underneathtime:chronicle/day_producer",
+      "underneathtime:chronicle/space_producer_3",
+      "underneathtime:chronicle/month_producer",
+      "underneathtime:chronicle/space_producer_4",
+      "underneathtime:chronicle/year_producer",
+      "underneathtime:chronicle/space_producer_5",
+      "underneathtime:chronicle/time_pulverizer",
+      "underneathtime:chronicle/alloy_press",
+      "underneathtime:chronicle/star_loom",
+      "underneathtime:chronicle/paradox_furnace",
+      "underneathtime:chronicle/reverse_furnace",
+      "underneathtime:chronicle/spindle",
+      "underneathtime:chronicle/rift_miner",
+      "underneathtime:chronicle/time_shop",
+      "underneathtime:chronicle/relay_station",
+      "underneathtime:chronicle/clock_tower",
+      "underneathtime:chronicle/distiller",
+      "underneathtime:chronicle/rift_key",
+      "underneathtime:chronicle/anchor",
+      "underneathtime:chronicle/remote",
+      "underneathtime:chronicle/return_scroll",
+      "underneathtime:chronicle/time_wand",
+      "underneathtime:chronicle/phase_wand",
+      "underneathtime:chronicle/stasis_pearl",
+      "underneathtime:chronicle/memory_locket",
+      "underneathtime:chronicle/spectacles",
+      "underneathtime:chronicle/chronostice",
+      "underneathtime:chronicle/space_dust",
+      "underneathtime:chronicle/yesterday",
+      "underneathtime:chronicle/void_crystal",
+      "underneathtime:chronicle/time_capsule"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TKT",
+    "ByB",
+    "yyy"
+  ],
+  "key": {
+    "T": {
+      "item": "underneathtime:time_crystal"
+    },
+    "K": {
+      "item": "minecraft:clock"
+    },
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "y": {
+      "item": "minecraft:stone_bricks"
+    }
+  },
+  "result": {
+    "item": "underneathtime:time_altar",
+    "count": 1
+  }
+}

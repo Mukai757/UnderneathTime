@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/space_alloy",
+  "display": {
+    "icon": {
+      "item": "underneathtime:minute_producer"
+    },
+    "title": {
+      "text": "一分钟的重量"
+    },
+    "description": {
+      "text": "黄铜与潮汐 · 升级到分级集时器。每秒 60 mB，月亮越圆，露天的额外产量越高。换机前先导出库存。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

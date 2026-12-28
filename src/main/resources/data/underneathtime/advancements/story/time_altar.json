@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/dawn",
+  "display": {
+    "icon": {
+      "item": "underneathtime:time_altar"
+    },
+    "title": {
+      "text": "缺了一页的书"
+    },
+    "description": {
+      "text": "露天观测者 · 搭一座时流祭坛。四个正方向各隔一格放一座时砂基座，所有基座与核心同高。露天摆放。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

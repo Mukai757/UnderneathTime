@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/quiet",
+  "display": {
+    "icon": {
+      "item": "underneathtime:second_producer"
+    },
+    "title": {
+      "text": "带走一滴时间"
+    },
+    "description": {
+      "text": "露天观测者 · 放置秒级集时器。每秒自动生成 1 mB 时间流体，可用空桶或双相导管导出。右击查看储量。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

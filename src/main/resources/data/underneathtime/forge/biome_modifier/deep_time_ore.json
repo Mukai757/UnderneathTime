@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "underneathtime:deep_time_ore",
+  "step": "underground_ores"
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BWB",
+    "MKM",
+    "BWB"
+  ],
+  "key": {
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "W": {
+      "item": "underneathtime:resonant_wire"
+    },
+    "M": {
+      "item": "underneathtime:space_alloy"
+    },
+    "K": {
+      "item": "minecraft:clock"
+    }
+  },
+  "result": {
+    "item": "underneathtime:station_clock",
+    "count": 2
+  }
+}

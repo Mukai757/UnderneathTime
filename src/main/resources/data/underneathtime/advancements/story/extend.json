@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/sell",
+  "display": {
+    "icon": {
+      "item": "underneathtime:time_fragment"
+    },
+    "title": {
+      "text": "吃掉五分钟"
+    },
+    "description": {
+      "text": "灰烬里的人 · 右击一枚时间碎片。每片为钟表添上 5 分钟。潜行会消耗整叠。去露天寻找坠落的龙息微光。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

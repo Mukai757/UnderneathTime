@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BHB",
+    "UXU",
+    "BIB"
+  ],
+  "key": {
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "H": {
+      "type": "underneathtime:empty_vessel",
+      "item": "underneathtime:hourglass_1"
+    },
+    "U": {
+      "item": "underneathtime:space_coil"
+    },
+    "X": {
+      "item": "underneathtime:brass_casing"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "underneathtime:time_binder",
+    "count": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/extend",
+  "display": {
+    "icon": {
+      "item": "underneathtime:hourglass_1"
+    },
+    "title": {
+      "text": "容器的底部"
+    },
+    "description": {
+      "text": "灰烬里的人 · 用玻璃、沙子和木棍制成简易沙漏。时之书的图录可查工作台配方。容器里的时间不随死亡损失。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

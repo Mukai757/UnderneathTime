@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/star_loom",
+  "display": {
+    "icon": {
+      "item": "underneathtime:light_spool"
+    },
+    "title": {
+      "text": "收束散射光"
+    },
+    "description": {
+      "text": "无影列车 · 把两根共振线和一份棱光尘送入织星机，做成光线轴。它能固定一段刚刚流过的时间。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

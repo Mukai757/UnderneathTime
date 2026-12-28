@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/time_diamond",
+  "display": {
+    "icon": {
+      "item": "underneathtime:rift_key"
+    },
+    "title": {
+      "text": "是谁还在站台"
+    },
+    "description": {
+      "text": "六小时的车票 · 做出裂隙钥匙。保持主手持钥匙，副手放与当前世界对应的封印。战斗前备齐装备与食物。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

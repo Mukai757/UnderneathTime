@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " B ",
+    "BLB",
+    "yyy"
+  ],
+  "key": {
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "L": {
+      "item": "underneathtime:moon_lens"
+    },
+    "y": {
+      "item": "minecraft:stone_bricks"
+    }
+  },
+  "result": {
+    "item": "underneathtime:sundial",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "underneathtime:block/void_ore",
+    "m0": "underneathtime:block/void_ore"
+  },
+  "elements": [
+    {"from":[0,0,0],"to":[16,16,16],"faces":{"north":{"texture":"#m0","uv":[0,0,16,16],"cullface":"north"},"east":{"texture":"#m0","uv":[0,0,16,16],"cullface":"east"},"south":{"texture":"#m0","uv":[0,0,16,16],"cullface":"south"},"west":{"texture":"#m0","uv":[0,0,16,16],"cullface":"west"},"up":{"texture":"#m0","uv":[0,0,16,16],"cullface":"up"},"down":{"texture":"#m0","uv":[0,0,16,16],"cullface":"down"}}}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "ripe=true": {
+      "model": "underneathtime:block/chronostice_ripe"
+    },
+    "ripe=false": {
+      "model": "underneathtime:block/chronostice"
+    }
+  }
+}

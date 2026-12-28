@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/gear_socket",
+  "display": {
+    "icon": {
+      "item": "minecraft:netherrack"
+    },
+    "title": {
+      "text": "地狱的背面"
+    },
+    "description": {
+      "text": "无影列车 · 通过下界传送门进入下界，带回石英、烈焰棒和萤石粉。从零世界出发更容易回到你原来的家。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

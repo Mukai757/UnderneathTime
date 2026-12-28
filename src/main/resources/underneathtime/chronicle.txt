@@ -1,0 +1,62 @@
+# chapter|flag|icon|title|hint|reward seconds|reward item|count
+灰烬里的人|sign|liber|欢迎光临|你寻求力量，而我会赠予你知识。战忽局的来信只有这句话。请在时之书里登记一种身份。|0|time_fragment|2
+灰烬里的人|city1|minecraft:compass|空白的船票|抵达时砂矿港。挑战者在野外落地，觉醒者先在零世界挖石 32 次或击杀 3 只敌怪，再从航线出发。|300|minecraft:bread|6
+灰烬里的人|sell|minecraft:oak_log|把明天卖给昨天|从回收页售出 8 根原木或 32 块圆石，也可在城中蓝色收购牌回收一批物资。|300|minecraft:glass|6
+灰烬里的人|extend|time_fragment|吃掉五分钟|右击一枚时间碎片。每片为钟表添上 5 分钟。潜行会消耗整叠。去露天寻找坠落的龙息微光。|60|time_sand|4
+灰烬里的人|hourglass_1|hourglass_1|容器的底部|用玻璃、沙子和木棍制成简易沙漏。时之书的图录可查工作台配方。容器里的时间不随死亡损失。|120|minecraft:sand|4
+灰烬里的人|store|hourglass_1|替未来的自己保管|手持沙漏，潜行右击存入最多 60 秒，普通右击取回。时间银行允许更大额的存取。|300|minecraft:amethyst_shard|4
+灰烬里的人|time_crystal|time_crystal|石英里的钟声|地底的时砂矿会掉落时之砂，也能用紫水晶和红石合成。在工作台将砂凝为时之晶体。|600|minecraft:redstone|8
+灰烬里的人|brass_plate|brass_plate|学徒的第一块黄铜|铜锭和金粒可在工作台制成黄铜压板。以后换用空间辊压机可以节约黄金。|300|minecraft:copper_ingot|6
+露天观测者|astrolabe|astrolabe|画一条地平线|做出星盘，拿在手里到露天右击。选曙光，把内中外环分别对到金色刻度，再记录。|600|minecraft:gold_ingot|4
+露天观测者|dawn|dawn_dial|曙光从哪边来|白天在无遮挡的天空下观测曙光。三个环可以向两侧拨动。相应仪式此后不受时间限制。|600|time_crystal|2
+露天观测者|time_altar|time_altar|缺了一页的书|搭一座时流祭坛。四个正方向各隔一格放一座时砂基座，所有基座与核心同高。露天摆放。|300|time_sand|4
+露天观测者|pedestal|pedestal|四盏灯|四座基座各收一份材料。再次右击会取回。空手点核心查看仪式，缺基座时手持材料点核心可见光点。|600|minecraft:glass|4
+露天观测者|moon_lens|moon_lens|第一束光|选择第一束光。基座各放一份，合计两时之砂与两玻璃。用原版时钟点核心，制成两枚月相透镜。|720|time_fragment|4
+露天观测者|dusk|dusk_dial|潮水倒映落日|等到夜晚，再次手持星盘记录晚潮。同调时可少付四分之一仪式费用。|600|minecraft:lapis_lazuli|6
+露天观测者|quiet|quiet_dial|第三颗无名星|登上 Y≥96 的高处，在露天校准静夜。这里的星光能稳定三世界最深处的裂隙。|900|space_coil|2
+露天观测者|second_producer|second_producer|带走一滴时间|放置秒级集时器。每秒自动生成 1 mB 时间流体，可用空桶或双相导管导出。右击查看储量。|600|conduit|4
+黄铜与潮汐|first_drop|chronoplasm_bucket|时间是可以倾倒的|等集时器产出第一滴。用一桶流体接触钻石块，流体源会凝成钻石矿。后期再试也来得及。|120|minecraft:coal|8
+黄铜与潮汐|space_producer_0|space_producer_0|火的另一种读法|在集时器旁建空间燃机 Ⅰ。燃料槽只接收可燃物。管道或相邻方块都可以传输。|300|minecraft:coal|6
+黄铜与潮汐|first_flux|space_coil|点火|投入煤炭。燃机对外输出 FE。增压模式里 1 mB 时间流体可将一秒燃烧压入一刻。|300|resonant_wire|4
+黄铜与潮汐|time_pulverizer|time_pulverizer|研钵的继承者|造时间磨粉机，让它同时接触两台生产机，或用双相导管一同接入。原料在左，右侧为产物。|300|minecraft:quartz|4
+黄铜与潮汐|work_time_pulverizer|space_dust|空之尘|磨碎下界石英或末影珍珠。第一批石英由研究所寄来。打开机器翻看各配方及所需库存。|600|minecraft:iron_ingot|6
+黄铜与潮汐|alloy_press|alloy_press|空间的折痕|做出空间辊压机，用管道接上时间与能量。材料按图录从左到右放入。|300|minecraft:iron_ingot|4
+黄铜与潮汐|space_alloy|space_alloy|双生金属|两铁锭与两空之尘辊压为两块空间合金。矿港的夜班工程师用它把轨道铺到地平线之外。|900|time_fragment|6
+黄铜与潮汐|minute_producer|minute_producer|一分钟的重量|升级到分级集时器。每秒 60 mB，月亮越圆，露天的额外产量越高。换机前先导出库存。|1200|time_diamond|1
+六小时的车票|gear_socket|gear_socket|拆开附魔|合成刻盘基板。按顺序安装模块，前置效果和副作用都会改变后续模块。|600|time_fragment|4
+六小时的车票|gear_sword|gear_sword|断时|取得断时长剑。主手潜行右击打开刻盘。剑用器内时间运行，先从账户存入几分钟。|600|module_greed|1
+六小时的车票|socket|module_greed|第一道刻痕|在刻盘中左击背包模块安装，点两槽换位，右击拆除。贪婪可以在攻击敌怪时蓄时。|900|module_stability|1
+六小时的车票|time_diamond|time_diamond|龙息之下|无精准采集挖钻石矿时有八分之一概率掉时间钻石，也可用八枚碎片围一钻石制成。|1200|minecraft:diamond|2
+六小时的车票|rift_key|rift_key|是谁还在站台|做出裂隙钥匙。保持主手持钥匙，副手放与当前世界对应的封印。战斗前备齐装备与食物。|1200|moon_lens|1
+六小时的车票|echo_seal|echo_seal|初响|在祭坛举行初响仪式。离开一世界主城 112 格以上，找一片平坦、露天且没有积水的土地。|900|minecraft:golden_apple|2
+六小时的车票|echo|echo_seal|回声卫士|在一世界野外用钥匙唤醒卫士。离开红圈，赶进蓝圈。胜利后你会收到七小时，足够支付一张旧票。|600|minecraft:blaze_rod|1
+六小时的车票|city2|station_clock|白陶高台|通过时之书前往二世界。旧传送牌写着六小时。保护刚到期的生存者有三分钟直接免票。|1800|minecraft:ender_pearl|4
+无影列车|nether|minecraft:netherrack|地狱的背面|通过下界传送门进入下界，带回石英、烈焰棒和萤石粉。从零世界出发更容易回到你原来的家。|1800|minecraft:glowstone_dust|8
+无影列车|space_producer_1|space_producer_1|十倍磁场|升级到二级空间燃机。燃烧效率与缓冲上限上升，留意库存满时燃烧会暂停。|1200|brass_plate|8
+无影列车|star_loom|star_loom|第一根经线|组装织星机。辊压机将黄铜压板和红石压成共振线，磨粉机将萤石粉磨成棱光尘。|900|time_diamond|2
+无影列车|light_spool|light_spool|收束散射光|把两根共振线和一份棱光尘送入织星机，做成光线轴。它能固定一段刚刚流过的时间。|1200|space_alloy|4
+无影列车|work_star_loom|chrono_ingot|昨天的锭|在织星机用时间钻石和空间合金制作时锭。它能抵抗下一次相变。|900|orbital_gear|2
+无影列车|hour_producer|hour_producer|整点报时|建造时级集时器。悖论熔炉会消耗大量流体，最好为它单独安排一条供应线。|1800|minecraft:obsidian|6
+无影列车|paradox_furnace|paradox_furnace|悖论的温度|造悖论熔炉。先磨碎黑曜石得到悖论尘，再将两份尘和末影珍珠投入炉内。每次有两成概率失败。|900|minecraft:ender_pearl|4
+无影列车|void_pearl|void_pearl|缺席的乘客|拿到虚空珠。记录晚潮后，用它与两个时锭、一枚轨道齿轮摆上祭坛，主手持烈焰棒。|1200|minecraft:blaze_rod|2
+无影列车|umbra_seal|umbra_seal|影子过站|完成影子过站仪式。列车长守在二世界。准备远程武器，金色平行线出现时往侧面跑。|1800|minecraft:golden_apple|3
+无影列车|umbra|umbra_seal|无影列车长|击败列车长。最后一阶段预警缩短。拿到星核，前往第三座城。|3600|light_spool|4
+天穹的背面|city3|star_core|四相环城|登上三世界的白石圆盘。城门有一块眼熟的金色踏板。东北广场的航线可以抵达空间站。|1800|space_alloy|6
+天穹的背面|end|minecraft:end_stone|空间从何处诞生|在零世界找要塞，进入末地。岛上的虚空矿是关键矿物，紫颂果也能在织星机中提供晶体。|2400|minecraft:ender_pearl|4
+天穹的背面|void_crystal|void_crystal|看不见的矿脉|在末地岛用钻石级镐取虚空晶。用空之尘和紫颂果也能织造。将矿物带回工业区。|3600|void_crystal|4
+天穹的背面|horizon_plate|horizon_plate|把地平线压平|将两空间合金与虚空晶辊压成视界板。开始给生产线扩容，确认电力和时间流体都充足。|1200|memory_foil|4
+天穹的背面|day_producer|day_producer|一天之内|建日级集时器。高阶设备必须有足够的启动库存，联通管道后也要留出基座的位置。|3600|star_inlay|4
+天穹的背面|spindle|spindle|两条路的交点|按图录围出时轴耦合器，在机器中点检查可看到缺块。先建底板和四根角柱，控制器在中心。|1800|chrono_ingot|6
+天穹的背面|spacetime_alloy|spacetime_alloy|同时存在|在耦合器中用两时锭与一视界板做出时空合金。右侧留出空间，避免产物堵塞。|3600|horizon_plate|4
+天穹的背面|rift_miner|rift_miner|空无之矿|依照五乘五底板图搭建裂隙采矿机。正中上方两格是哭泣的黑曜石。|1800|void_crystal|3
+天穹的背面|work_rift_miner|minecraft:diamond|无中生有|用一虚空晶和一钻石试运行。加入末影珍珠可增殖虚空晶。采矿机也能生产凋灵骷髅头颅。|3600|prismatic_dust|6
+天穹的背面|month_producer|month_producer|一轮月相|制作月级集时器。三十天的光阴可以在一次机械脉冲内抵达。准备修建蒸馏塔。|3600|zenith_prism|2
+第十三刻|distiller|distiller|逆着流向的雨|建造岁月蒸馏塔。四角从底板往上各有三节机壳和一块裂隙玻璃，塔顶中央再放报时钟。|3600|time_crystal|4
+第十三刻|yesterday|yesterday|收集昨日|两枚时之晶体与两片记忆箔可蒸馏出昨日。逆流熔炉还原紫水晶块也能提供回响碎片。|3600|void_pearl|2
+第十三刻|tomorrow|tomorrow|向未来索取|蒸馏虚空珠和天顶棱镜，获得明日。做两组，为仪式和耦合各留一组。|3600|yesterday|1
+第十三刻|midnight|midnight|最后一分钟|耦合昨日与明日。午夜是两日之间一条极窄的接缝。让它稳定至少 30 秒。|7200|star_core|1
+第十三刻|abyss_seal|abyss_seal|终站报时|祭坛以星核为引，时空合金、昨日、明日与天顶棱镜各一。请到三世界城外，迎接最后一位守夜人。|7200|minecraft:enchanted_golden_apple|1
+第十三刻|abyss|abyss_seal|把钟拨到十三|主手钥匙，副手终站封印。守夜人在最后一段血量会缩短预警。保持机动，优先留出靠近蓝圈的体力。|86400|spacetime_alloy|6
+第十三刻|year_producer|year_producer|伟大时代|用午夜与星核搭建年级集时器。每秒流过三千一百一十万四千毫桶，注意关闭闲置燃机。|86400|void_frame|2
+第十三刻|eternity|eternity|让河流记住你|将两虚空框架和下界之星耦合，或蒸馏两时锭与一份午夜。还有一条利用龙息的祭坛路线。|86400|midnight|1
+第十三刻|ending|eternal_watch|写在钟面的背后|在这里决定时钟接下来的走向。三种结局都保留世界和物资，星盘可以继续使用。|259200|eternal_watch|1

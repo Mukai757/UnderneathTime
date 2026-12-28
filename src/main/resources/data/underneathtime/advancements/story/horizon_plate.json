@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/void_crystal",
+  "display": {
+    "icon": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "title": {
+      "text": "把地平线压平"
+    },
+    "description": {
+      "text": "天穹的背面 · 将两空间合金与虚空晶辊压成视界板。开始给生产线扩容，确认电力和时间流体都充足。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

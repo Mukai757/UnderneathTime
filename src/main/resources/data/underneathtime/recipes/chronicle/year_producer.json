@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cpc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "underneathtime:void_frame"
+    },
+    "b": {
+      "item": "underneathtime:spacetime_alloy"
+    },
+    "c": {
+      "item": "underneathtime:midnight"
+    },
+    "p": {
+      "item": "underneathtime:month_producer"
+    }
+  },
+  "result": {
+    "item": "underneathtime:year_producer",
+    "count": 1
+  }
+}

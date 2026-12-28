@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " a ",
+    "dsv",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "underneathtime:spacetime_alloy"
+    },
+    "d": {
+      "item": "underneathtime:star_core"
+    },
+    "s": {
+      "item": "underneathtime:gear_socket"
+    },
+    "v": {
+      "item": "underneathtime:void_pearl"
+    }
+  },
+  "result": {
+    "item": "underneathtime:gear_ascension",
+    "count": 1
+  }
+}

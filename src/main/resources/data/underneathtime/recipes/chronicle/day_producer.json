@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cpc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "b": {
+      "item": "underneathtime:chrono_ingot"
+    },
+    "c": {
+      "item": "underneathtime:void_crystal"
+    },
+    "p": {
+      "item": "underneathtime:hour_producer"
+    }
+  },
+  "result": {
+    "item": "underneathtime:day_producer",
+    "count": 1
+  }
+}

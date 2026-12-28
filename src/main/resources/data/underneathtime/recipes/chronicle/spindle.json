@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "huh",
+    "ZYZ",
+    "MaM"
+  ],
+  "key": {
+    "h": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "u": {
+      "item": "underneathtime:void_crystal"
+    },
+    "Z": {
+      "item": "underneathtime:chrono_ingot"
+    },
+    "Y": {
+      "item": "underneathtime:orbital_gear"
+    },
+    "M": {
+      "item": "underneathtime:space_alloy"
+    },
+    "a": {
+      "item": "underneathtime:star_core"
+    }
+  },
+  "result": {
+    "item": "underneathtime:spindle",
+    "count": 1
+  }
+}

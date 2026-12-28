@@ -1,0 +1,28 @@
+{
+  "parent": "underneathtime:story/store",
+  "display": {
+    "icon": {
+      "item": "underneathtime:time_crystal"
+    },
+    "title": {
+      "text": "石英里的钟声"
+    },
+    "description": {
+      "text": "灰烬里的人 · 地底的时砂矿会掉落时之砂，也能用紫水晶和红石合成。在工作台将砂凝为时之晶体。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "sealed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "sealed"
+    ]
+  ]
+}

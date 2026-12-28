@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " c ",
+    "bfb",
+    " r "
+  ],
+  "key": {
+    "c": {
+      "item": "underneathtime:time_crystal"
+    },
+    "b": {
+      "item": "underneathtime:brass_plate"
+    },
+    "f": {
+      "item": "underneathtime:time_fragment"
+    },
+    "r": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "underneathtime:gear_socket",
+    "count": 2
+  }
+}

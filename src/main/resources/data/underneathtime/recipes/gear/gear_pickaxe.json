@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ata",
+    " s ",
+    " c "
+  ],
+  "key": {
+    "a": {
+      "item": "underneathtime:space_alloy"
+    },
+    "t": {
+      "item": "underneathtime:time_diamond"
+    },
+    "s": {
+      "item": "underneathtime:gear_socket"
+    },
+    "c": {
+      "item": "underneathtime:space_coil"
+    }
+  },
+  "result": {
+    "item": "underneathtime:gear_pickaxe",
+    "count": 1
+  }
+}

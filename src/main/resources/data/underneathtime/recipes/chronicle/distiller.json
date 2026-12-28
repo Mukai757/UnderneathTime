@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sqs",
+    "hah",
+    "YXY"
+  ],
+  "key": {
+    "s": {
+      "item": "underneathtime:spacetime_alloy"
+    },
+    "q": {
+      "item": "underneathtime:zenith_prism"
+    },
+    "h": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "a": {
+      "item": "underneathtime:star_core"
+    },
+    "Y": {
+      "item": "underneathtime:orbital_gear"
+    },
+    "X": {
+      "item": "underneathtime:brass_casing"
+    }
+  },
+  "result": {
+    "item": "underneathtime:distiller",
+    "count": 1
+  }
+}

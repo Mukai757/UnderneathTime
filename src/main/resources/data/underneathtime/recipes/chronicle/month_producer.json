@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cpc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "underneathtime:spacetime_alloy"
+    },
+    "b": {
+      "item": "underneathtime:star_core"
+    },
+    "c": {
+      "item": "underneathtime:zenith_prism"
+    },
+    "p": {
+      "item": "underneathtime:day_producer"
+    }
+  },
+  "result": {
+    "item": "underneathtime:month_producer",
+    "count": 1
+  }
+}

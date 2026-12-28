@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>时空深渊 · 星图画册</title>
+<style>/*SKY*/</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+ <defs>
+  <path id="ico-star" fill="currentColor" stroke="none" d="M12 0 13.7 8.7 20 4 15.3 10.3 24 12 15.3 13.7 20 20 13.7 15.3 12 24 10.3 15.3 4 20 8.7 13.7 0 12 8.7 10.3 4 4 10.3 8.7Z"/>
+  <g id="ico-help"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2.1C13.1 12 12 12.7 12 14m0 3v.2"/></g>
+  <path id="ico-left" d="m15.5 4-8 8 8 8"/><path id="ico-right" d="m8.5 4 8 8-8 8"/>
+  <path id="ico-expand" d="M4 9V4h5M15 4h5v5m0 6v5h-5M9 20H4v-5"/>
+  <path id="ico-shrink" d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/>
+  <path id="ico-zoomout" d="M5 12h14"/><path id="ico-zoomin" d="M5 12h14M12 5v14"/>
+  <path id="ico-reset" d="M5 7a8.6 8.6 0 1 1-1 8M5 3v5h5"/>
+  <g id="ico-sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3M4 4l2.2 2.2M1 12h3M4 20l2.2-2.2M12 20v3M17.8 17.8 20 20M20 12h3M17.8 6.2 20 4"/></g>
+  <g id="ico-moon"><path d="M19 16q-12 2-11-12a9 9 0 1 0 11 12Z"/><path d="M16 2v8M12 6h8m.5 4v3m-1.5-1.5h3"/></g>
+  <g id="ico-orbit"><ellipse cx="12" cy="12" rx="11" ry="4.5" transform="rotate(-24 12 12)"/><circle cx="12" cy="12" r="7.5"/><path d="M12 10v4m-2-2h4"/></g>
+  <path id="ico-play" fill="currentColor" stroke-width="1" d="m6 4 14 8-14 8Z"/>
+  <path id="ico-pause" stroke-width="3.2" d="M8 5v14M16 5v14"/>
+  <g id="ico-search"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6"/></g>
+  <path id="ico-close" d="m5 5 14 14M5 19 19 5"/>
+  <path id="ico-info" d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2Zm0 0v15M5 9l4 .8M5 13l4 .8M15 10l4-1M15 14l4-1"/>
+  <path id="ico-drag" d="M2 12h20M12 2v20M6 8l-4 4 4 4m12-8 4 4-4 4M8 6l4-4 4 4m0 12-4 4-4-4"/>
+  <g id="ico-box"><path d="M3 7 12 2 21 7v10l-9 5-9-5Z M3 7l9 5 9-5m-9 5v10"/></g>
+  <path id="ico-grid" d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/>
+  <path id="ico-instrument" d="M6 4h12M6 20h12M8 4v3l4 5-4 5v3m8-16v3l-4 5 4 5v3"/>
+ </defs>
+</svg>
+<header id="head">
+ <div class="mast"><div class="crest"><svg class="ico"><use href="#ico-star"/></svg></div>
+ <div><h1>星图画册</h1><div class="subhead">时空深渊　·　第十三刻</div></div></div>
+ <nav id="tabs" aria-label="馆藏分类"></nav>
+ <div class="head-actions">
+  <button id="motion" data-glyph="pause" class="tool labelled" aria-label="暂停全部动态" title="暂停全部动态"><span>暂停</span></button>
+  <button id="help" data-glyph="help" class="tool" aria-label="查看操作说明" title="操作说明"></button>
+ </div>
+</header>
+<main>
+ <section class="night" id="display" aria-label="观测台">
+  <div id="view">
+   <div class="stars" aria-hidden="true"></div>
+   <div class="sky"><!--DIAL--><!--STAND--><div class="shine"></div></div>
+   <canvas id="motes" aria-hidden="true"></canvas>
+   <div id="glass" role="img" tabindex="0" aria-label="拖动旋转，滚轮缩放，方向键调整视角"></div>
+   <div class="view-top">
+    <div id="number"><b id="folio">01</b><span class="stroke"></span><span id="pages">11</span><span id="series"></span></div>
+    <button class="tool" id="focus" data-glyph="expand" aria-label="专注观赏" title="专注观赏　F"></button>
+   </div>
+   <button id="previous" class="flip" data-glyph="left" title="上一件" aria-label="上一件"></button>
+   <button id="next" class="flip" data-glyph="right" title="下一件" aria-label="下一件"></button>
+   <div id="error" hidden role="alert">暂时无法加载这件藏品。请试着打开其他藏品，或用新版浏览器打开画册。</div>
+  </div>
+  <div class="console" aria-label="视角与光照">
+    <button class="switch" id="rotate" data-glyph="orbit" aria-pressed="true" title="环视"><span>环视</span></button>
+    <div class="lens-scale">
+      <button class="tool" data-glyph="zoomout" id="minus" aria-label="缩小" title="缩小　−"></button>
+      <button id="zoom" title="恢复原始倍率" aria-label="恢复原始倍率">100%</button>
+      <button class="tool" data-glyph="zoomin" id="plus" aria-label="放大" title="放大　＋"></button>
+    </div>
+    <button class="tool" id="recenter" data-glyph="reset" title="重置视角　0" aria-label="重置视角"></button>
+    <button class="switch" id="light" data-glyph="moon" aria-pressed="true" title="切换月光与原色"><span>月光</span></button>
+  </div>
+  <div class="inscription" aria-live="polite" aria-atomic="true">
+    <div class="title">
+     <h2 id="name">星盘</h2>
+     <div class="modes" id="modes"></div>
+     <button id="about" class="switch" data-glyph="info" aria-label="藏品档案"><span>藏品档案</span></button>
+    </div>
+    <p id="verse"></p><p id="tip"></p>
+  </div>
+ </section>
+ <aside id="catalog" aria-label="馆藏目录">
+  <div id="catalogHead">
+   <div class="chapter"><h2 id="chapter">典藏圣物</h2><small id="total">11 件</small></div>
+   <div class="finder">
+    <svg class="ico" aria-hidden="true"><use href="#ico-search"/></svg>
+    <input id="search" type="search" autocomplete="off" placeholder="查找全部藏品" aria-label="按中文名或物品 ID 查找全部藏品">
+    <button id="clear" class="tool" data-glyph="close" hidden aria-label="清空搜索"></button>
+    <kbd id="findHint">/</kbd>
+   </div>
+   <div id="filters" class="filters"></div>
+  </div>
+  <div id="shelves" tabindex="-1">
+    <div id="items"></div>
+    <div id="empty" hidden>没有找到相符的藏品。试试“星”或“time”。</div>
+  </div>
+  <div class="tail"><svg class="ico"><use href="#ico-drag"/></svg><span id="hint">拖动旋转　·　滚轮缩放</span></div>
+ </aside>
+</main>
+<dialog id="dialog" aria-labelledby="sheetTitle">
+ <div class="dialog-top"><h2 id="sheetTitle">藏品档案</h2><button class="tool" id="close" data-glyph="close" aria-label="关闭"></button></div>
+ <div id="article"></div>
+</dialog>
+<noscript>请启用 JavaScript 阅读这本离线画册。</noscript>
+<script>
+'use strict';
+const ARCHIVE=/*ARCHIVE*/;
+/*ENGINE*/
+/*APP*/
+</script>
+</body>
+</html>
+

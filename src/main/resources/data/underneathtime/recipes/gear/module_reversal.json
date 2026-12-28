@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " a ",
+    "lpr",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:clock"
+    },
+    "b": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "l": {
+      "item": "underneathtime:time_crystal"
+    },
+    "p": {
+      "item": "underneathtime:gear_socket"
+    },
+    "r": {
+      "item": "underneathtime:space_coil"
+    }
+  },
+  "result": {
+    "item": "underneathtime:module_reversal",
+    "count": 1
+  }
+}

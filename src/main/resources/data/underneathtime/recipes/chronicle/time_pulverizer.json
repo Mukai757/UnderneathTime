@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BIB",
+    "jXj",
+    "BUB"
+  ],
+  "key": {
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "j": {
+      "item": "minecraft:piston"
+    },
+    "X": {
+      "item": "underneathtime:brass_casing"
+    },
+    "U": {
+      "item": "underneathtime:space_coil"
+    }
+  },
+  "result": {
+    "item": "underneathtime:time_pulverizer",
+    "count": 1
+  }
+}

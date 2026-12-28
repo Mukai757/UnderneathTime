@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "TET",
+    " F "
+  ],
+  "key": {
+    "F": {
+      "item": "underneathtime:time_fragment"
+    },
+    "T": {
+      "item": "underneathtime:time_crystal"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "result": {
+    "item": "underneathtime:stasis_pearl",
+    "count": 3
+  }
+}

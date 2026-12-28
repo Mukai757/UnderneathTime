@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ttt",
+    "tEt",
+    "ttt"
+  ],
+  "key": {
+    "t": {
+      "item": "underneathtime:time_capsule"
+    },
+    "E": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "result": {
+    "item": "underneathtime:yesterday",
+    "count": 1
+  }
+}
